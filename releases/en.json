@@ -1,0 +1,26 @@
+{
+  "schema": 2,
+  "region": "en",
+  "releases": [
+    {
+      "appVersion": "6.1.6",
+      "appHash": "043437c7-7a98-400c-ae3d-9be091ef9bf3",
+      "android": {
+        "versionCode": 112,
+        "files": [
+          {
+            "name": "com.sega.ColorfulStage.en.apk",
+            "size": 166462546,
+            "sha256": "9d8de059c4e212fd96e9bda36dedc843047679e46d1c39a153c06a21347e3759"
+          },
+          {
+            "name": "com.sega.ColorfulStage.en.config.arm64_v8a.apk",
+            "size": 70577235,
+            "sha256": "04707bebfb4d2952ddae1b88cdc2c06e8ae966902c33d99aa604c91a55a36218"
+          }
+        ],
+        "mirrors": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "schema": 2,
+  "region": "jp",
+  "versions": [
+    {
+      "appVersion": "7.1.1",
+      "compatibilities": [
+        {
+          "dataVersion": "7.1.0.103",
+          "assetVersion": "7.1.0.100",
+          "assetHash": "031ee347-8f39-4d65-91c1-00a91ad08f1d"
+        }
+      ]
+    }
+  ]
+}

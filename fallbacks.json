@@ -1,0 +1,15 @@
+{
+  "schema": 2,
+  "repositories": [
+    {
+      "name": "github",
+      "url": "https://github.com/ReversedSEKAI/sssekai-info.git",
+      "webUrl": "https://github.com/ReversedSEKAI/sssekai-info"
+    },
+    {
+      "name": "codeberg",
+      "url": "https://codeberg.org/ReversedSEKAI/sssekai-info.git",
+      "webUrl": "https://codeberg.org/ReversedSEKAI/sssekai-info"
+    }
+  ]
+}
