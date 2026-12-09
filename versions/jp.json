@@ -3,8 +3,2843 @@
   "region": "jp",
   "versions": [
     {
+      "appVersion": "1.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.0.5",
+          "assetVersion": "1.0.2",
+          "assetHash": "e80c9c4c-b15b-4d09-9552-e7b9021a2afe"
+        },
+        {
+          "dataVersion": "1.0.5",
+          "assetVersion": "1.0.3",
+          "assetHash": "6a318c8d-6373-4ae0-aba1-65235a6b7e4c"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.0.1",
+      "compatibilities": [
+        {
+          "dataVersion": "1.0.1.0",
+          "assetVersion": "1.0.3",
+          "assetHash": "6a318c8d-6373-4ae0-aba1-65235a6b7e4c"
+        },
+        {
+          "dataVersion": "1.0.1.2",
+          "assetVersion": "1.0.10",
+          "assetHash": "c05d2321-f2f6-4526-9bbc-0da250b9d0b3"
+        },
+        {
+          "dataVersion": "1.0.1.3",
+          "assetVersion": "1.0.10",
+          "assetHash": "c05d2321-f2f6-4526-9bbc-0da250b9d0b3"
+        },
+        {
+          "dataVersion": "1.0.1.4",
+          "assetVersion": "1.0.10",
+          "assetHash": "c05d2321-f2f6-4526-9bbc-0da250b9d0b3"
+        },
+        {
+          "dataVersion": "1.0.1.5",
+          "assetVersion": "1.0.20",
+          "assetHash": "6fb97a30-4609-743b-7a87-ab7078320e6d"
+        },
+        {
+          "dataVersion": "1.0.1.6",
+          "assetVersion": "1.0.21",
+          "assetHash": "6fb97a30-4609-743b-7a87-ab7078320e6d"
+        },
+        {
+          "dataVersion": "1.0.1.7",
+          "assetVersion": "1.0.21",
+          "assetHash": "6fb97a30-4609-743b-7a87-ab7078320e6d"
+        },
+        {
+          "dataVersion": "1.0.1.9",
+          "assetVersion": "1.0.21",
+          "assetHash": "6fb97a30-4609-743b-7a87-ab7078320e6d"
+        },
+        {
+          "dataVersion": "1.0.1.10",
+          "assetVersion": "1.0.30",
+          "assetHash": "f8bced84-3a31-8b19-e1ff-4441d7c346ef"
+        },
+        {
+          "dataVersion": "1.0.1.11",
+          "assetVersion": "1.0.32",
+          "assetHash": "4464ec44-ee04-42cd-8df9-658191751e89"
+        },
+        {
+          "dataVersion": "1.0.1.12",
+          "assetVersion": "1.0.33",
+          "assetHash": "24e034d2-1d63-4483-90bb-5cda30357c61"
+        },
+        {
+          "dataVersion": "1.0.1.14",
+          "assetVersion": "1.0.40",
+          "assetHash": "f4cc897a-6604-4235-8995-e564fe5f58d3"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.1.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.1.0.1",
+          "assetVersion": "1.1.0.10",
+          "assetHash": "4cc52abd-8269-4b68-a5e1-81b1f32018e8"
+        },
+        {
+          "dataVersion": "1.1.0.2",
+          "assetVersion": "1.1.0.10",
+          "assetHash": "4cc52abd-8269-4b68-a5e1-81b1f32018e8"
+        },
+        {
+          "dataVersion": "1.1.0.20",
+          "assetVersion": "1.1.0.20",
+          "assetHash": "2436470f-6b72-47ef-8eff-2d8e61c5ecef"
+        },
+        {
+          "dataVersion": "1.1.0.21",
+          "assetVersion": "1.1.0.20",
+          "assetHash": "2436470f-6b72-47ef-8eff-2d8e61c5ecef"
+        },
+        {
+          "dataVersion": "1.1.0.22",
+          "assetVersion": "1.1.0.20",
+          "assetHash": "2436470f-6b72-47ef-8eff-2d8e61c5ecef"
+        },
+        {
+          "dataVersion": "1.1.0.30",
+          "assetVersion": "1.1.0.30",
+          "assetHash": "afeac20a-81e6-4261-b801-346eaad9955c"
+        },
+        {
+          "dataVersion": "1.1.0.40",
+          "assetVersion": "1.1.0.40",
+          "assetHash": "5baaead7-12e8-4577-8cc4-829fb57c489a"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.2.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.2.0.0",
+          "assetVersion": "1.2.0.0",
+          "assetHash": "b6248cba-a8c9-4f99-b5dc-f6839572a455"
+        },
+        {
+          "dataVersion": "1.2.0.5",
+          "assetVersion": "1.2.0.0",
+          "assetHash": "b6248cba-a8c9-4f99-b5dc-f6839572a455"
+        },
+        {
+          "dataVersion": "1.2.0.10",
+          "assetVersion": "1.2.0.10",
+          "assetHash": "bfb1c0b9-72bd-4164-848a-0df75af34c1a"
+        },
+        {
+          "dataVersion": "1.2.0.15",
+          "assetVersion": "1.2.0.15",
+          "assetHash": "1ab522b9-e374-4cad-bc35-579aedd35695"
+        },
+        {
+          "dataVersion": "1.2.0.20",
+          "assetVersion": "1.2.0.20",
+          "assetHash": "73c9b9ee-9903-473c-bab9-cb88166649f6"
+        },
+        {
+          "dataVersion": "1.2.0.25",
+          "assetVersion": "1.2.0.20",
+          "assetHash": "73c9b9ee-9903-473c-bab9-cb88166649f6"
+        },
+        {
+          "dataVersion": "1.3.0.4",
+          "assetVersion": "1.2.0.20",
+          "assetHash": "73c9b9ee-9903-473c-bab9-cb88166649f6"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.3.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.3.0.5",
+          "assetVersion": "1.3.0.0",
+          "assetHash": "ec3b0a26-bf62-4db1-b276-134102c7ddb5"
+        },
+        {
+          "dataVersion": "1.3.0.10",
+          "assetVersion": "1.3.0.10",
+          "assetHash": "4a32f92f-1a7f-4e2d-9dac-bd5b028838c9"
+        },
+        {
+          "dataVersion": "1.3.0.20",
+          "assetVersion": "1.3.0.20",
+          "assetHash": "bfd05cb6-7558-43cc-a1ea-8d56e50990eb"
+        },
+        {
+          "dataVersion": "1.3.1.1",
+          "assetVersion": "1.3.0.20",
+          "assetHash": "bfd05cb6-7558-43cc-a1ea-8d56e50990eb"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.3.1",
+      "compatibilities": [
+        {
+          "dataVersion": "1.3.1.4",
+          "assetVersion": "1.3.1.0",
+          "assetHash": "a9bfc88d-c69e-4c14-abbe-2dfea2f24a60"
+        },
+        {
+          "dataVersion": "1.3.1.5",
+          "assetVersion": "1.3.1.0",
+          "assetHash": "a9bfc88d-c69e-4c14-abbe-2dfea2f24a60"
+        },
+        {
+          "dataVersion": "1.3.1.10",
+          "assetVersion": "1.3.1.10",
+          "assetHash": "c5b5e251-5317-4718-b55c-30c4034a3316"
+        },
+        {
+          "dataVersion": "1.3.1.15",
+          "assetVersion": "1.3.1.15",
+          "assetHash": "c4040a07-5738-4d5b-aba8-585c6fa1f4b2"
+        },
+        {
+          "dataVersion": "1.3.1.20",
+          "assetVersion": "1.3.1.20",
+          "assetHash": "924c7ba8-6d12-4e36-9e54-582e4bdbca75"
+        },
+        {
+          "dataVersion": "1.3.1.30",
+          "assetVersion": "1.3.1.30",
+          "assetHash": "1c0928e1-81b6-48d0-9fc3-0517d8e909a1"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.3.2",
+      "compatibilities": [
+        {
+          "dataVersion": "1.6.12.12",
+          "assetVersion": "1.6.12.10",
+          "assetHash": "2cf22e4d-e43a-4b3f-a978-4c5cfbb77611"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.4.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.4.0.0",
+          "assetVersion": "1.4.0.0",
+          "assetHash": "97c157fc-4d5a-45a9-be75-1dcfe83a8153"
+        },
+        {
+          "dataVersion": "1.4.0.10",
+          "assetVersion": "1.4.0.10",
+          "assetHash": "c8c8c682-0c63-4eab-90c9-1c253952c628"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.4.1",
+      "compatibilities": [
+        {
+          "dataVersion": "1.4.0.10",
+          "assetVersion": "1.4.0.10",
+          "assetHash": "c8c8c682-0c63-4eab-90c9-1c253952c628"
+        },
+        {
+          "dataVersion": "1.4.0.20",
+          "assetVersion": "1.4.0.20",
+          "assetHash": "976ab984-30f6-4ae0-9b1d-33c3bb795ff1"
+        },
+        {
+          "dataVersion": "1.4.0.30",
+          "assetVersion": "1.4.0.30",
+          "assetHash": "bad11661-e16e-453c-a2a8-cc813bf1eca7"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.5.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.5.0.0",
+          "assetVersion": "1.5.0.0",
+          "assetHash": "30741062-0d4c-4522-bb4e-e54273556adb"
+        },
+        {
+          "dataVersion": "1.5.0.1",
+          "assetVersion": "1.5.0.10",
+          "assetHash": "c72b6a4c-0bc8-4889-b0d0-87a3996c5068"
+        },
+        {
+          "dataVersion": "1.5.1.1",
+          "assetVersion": "1.5.0.15",
+          "assetHash": "0ea66ecc-c6b8-4895-b9ba-f230f7ae0b0c"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.5.1",
+      "compatibilities": [
+        {
+          "dataVersion": "1.5.0.20",
+          "assetVersion": "1.5.0.20",
+          "assetHash": "3fd294f7-c55c-45dc-9d6b-3c2568c9a769"
+        },
+        {
+          "dataVersion": "1.5.1.1",
+          "assetVersion": "1.5.0.15",
+          "assetHash": "0ea66ecc-c6b8-4895-b9ba-f230f7ae0b0c"
+        },
+        {
+          "dataVersion": "1.5.1.20",
+          "assetVersion": "1.5.0.20",
+          "assetHash": "3fd294f7-c55c-45dc-9d6b-3c2568c9a769"
+        },
+        {
+          "dataVersion": "1.5.1.30",
+          "assetVersion": "1.5.0.30",
+          "assetHash": "b27b8ae8-5974-4707-9d50-c94241c162cd"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.6.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.6.0.10",
+          "assetVersion": "1.6.0.10",
+          "assetHash": "14125339-d052-49a6-865b-4ffc53cd2a8a"
+        },
+        {
+          "dataVersion": "1.6.0.16",
+          "assetVersion": "1.6.0.10",
+          "assetHash": "14125339-d052-49a6-865b-4ffc53cd2a8a"
+        },
+        {
+          "dataVersion": "1.6.0.18",
+          "assetVersion": "1.6.0.10",
+          "assetHash": "14125339-d052-49a6-865b-4ffc53cd2a8a"
+        },
+        {
+          "dataVersion": "1.6.0.19",
+          "assetVersion": "1.6.0.10",
+          "assetHash": "14125339-d052-49a6-865b-4ffc53cd2a8a"
+        },
+        {
+          "dataVersion": "1.6.0.20",
+          "assetVersion": "1.6.0.20",
+          "assetHash": "5cc8e7d2-9957-4623-b3d2-284daf2a86a9"
+        },
+        {
+          "dataVersion": "1.6.0.21",
+          "assetVersion": "1.6.0.20",
+          "assetHash": "5cc8e7d2-9957-4623-b3d2-284daf2a86a9"
+        },
+        {
+          "dataVersion": "1.6.0.30",
+          "assetVersion": "1.6.0.30",
+          "assetHash": "0292c941-49fe-48a5-85ab-fe9774affc90"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.7.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.7.0.0",
+          "assetVersion": "1.7.0.0",
+          "assetHash": "b8fd4a85-55e2-4e65-8d3b-d0c5f58dad2d"
+        },
+        {
+          "dataVersion": "1.7.0.10",
+          "assetVersion": "1.7.0.10",
+          "assetHash": "f42cfb46-7a89-485e-b29e-f6edfa4de00d"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.7.1",
+      "compatibilities": [
+        {
+          "dataVersion": "1.7.0.10",
+          "assetVersion": "1.7.0.10",
+          "assetHash": "f42cfb46-7a89-485e-b29e-f6edfa4de00d"
+        },
+        {
+          "dataVersion": "1.7.0.20",
+          "assetVersion": "1.7.0.20",
+          "assetHash": "36cc4158-e4ff-4e4e-bd15-960f59e2f744"
+        },
+        {
+          "dataVersion": "1.7.0.30",
+          "assetVersion": "1.7.0.30",
+          "assetHash": "91db8103-6470-467d-ad8e-78d71b0a7278"
+        },
+        {
+          "dataVersion": "1.7.0.31",
+          "assetVersion": "1.7.0.30",
+          "assetHash": "91db8103-6470-467d-ad8e-78d71b0a7278"
+        },
+        {
+          "dataVersion": "1.7.0.40",
+          "assetVersion": "1.7.0.40",
+          "assetHash": "f0486361-a09f-4625-9556-2bfffdd9106f"
+        },
+        {
+          "dataVersion": "1.7.0.50",
+          "assetVersion": "1.7.0.50",
+          "assetHash": "07bae563-61de-4d6a-9ee2-e21e8bcaac6d"
+        },
+        {
+          "dataVersion": "1.8.0.0",
+          "assetVersion": "1.8.0.0",
+          "assetHash": "1c20c22e-d836-44ac-a69d-c354d2aca869"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.8.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.8.0.1",
+          "assetVersion": "1.8.0.0",
+          "assetHash": "1c20c22e-d836-44ac-a69d-c354d2aca869"
+        },
+        {
+          "dataVersion": "1.8.0.10",
+          "assetVersion": "1.8.0.10",
+          "assetHash": "e23b47e4-8e44-44c0-b5fb-a67952e9a091"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.8.1",
+      "compatibilities": [
+        {
+          "dataVersion": "1.8.0.10",
+          "assetVersion": "1.8.0.10",
+          "assetHash": "e23b47e4-8e44-44c0-b5fb-a67952e9a091"
+        },
+        {
+          "dataVersion": "1.8.0.15",
+          "assetVersion": "1.8.0.15",
+          "assetHash": "3ad7b3d6-8960-4894-9e93-4008761facc5"
+        },
+        {
+          "dataVersion": "1.8.0.16",
+          "assetVersion": "1.8.0.15",
+          "assetHash": "3ad7b3d6-8960-4894-9e93-4008761facc5"
+        },
+        {
+          "dataVersion": "1.8.0.20",
+          "assetVersion": "1.8.0.20",
+          "assetHash": "d027cb35-de35-4e05-9787-db70fa35b512"
+        },
+        {
+          "dataVersion": "1.8.0.30",
+          "assetVersion": "1.8.0.30",
+          "assetHash": "eac319f9-a9b1-4734-b81a-4532b14aa511"
+        },
+        {
+          "dataVersion": "1.8.0.31",
+          "assetVersion": "1.8.0.30",
+          "assetHash": "eac319f9-a9b1-4734-b81a-4532b14aa511"
+        },
+        {
+          "dataVersion": "1.8.0.40",
+          "assetVersion": "1.8.0.40",
+          "assetHash": "0ce9347b-1ce2-4edf-8eb1-196ef577f1e6"
+        },
+        {
+          "dataVersion": "1.8.0.50",
+          "assetVersion": "1.8.0.50",
+          "assetHash": "11594c63-0167-4b5e-bc15-a2fd2027dd95"
+        },
+        {
+          "dataVersion": "1.8.0.60",
+          "assetVersion": "1.8.0.60",
+          "assetHash": "122a9fd4-176e-4cd8-b01f-9ccd04548c79"
+        },
+        {
+          "dataVersion": "1.8.0.65",
+          "assetVersion": "1.8.0.60",
+          "assetHash": "122a9fd4-176e-4cd8-b01f-9ccd04548c79"
+        },
+        {
+          "dataVersion": "1.8.0.70",
+          "assetVersion": "1.8.0.70",
+          "assetHash": "ef4a4457-9056-4e22-926a-f7bb606354a3"
+        },
+        {
+          "dataVersion": "1.8.0.71",
+          "assetVersion": "1.8.0.70",
+          "assetHash": "ef4a4457-9056-4e22-926a-f7bb606354a3"
+        },
+        {
+          "dataVersion": "1.8.0.80",
+          "assetVersion": "1.8.0.80",
+          "assetHash": "872b0ffd-78f3-43da-acf9-aed02245aef2"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.9.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.9.0.10",
+          "assetVersion": "1.9.0.10",
+          "assetHash": "5ebbb9d2-1561-4832-b12a-5783fda77f50"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.9.1",
+      "compatibilities": [
+        {
+          "dataVersion": "1.9.0.10",
+          "assetVersion": "1.9.0.10",
+          "assetHash": "5ebbb9d2-1561-4832-b12a-5783fda77f50"
+        },
+        {
+          "dataVersion": "1.9.0.20",
+          "assetVersion": "1.9.0.20",
+          "assetHash": "427ee369-6fc1-4a3e-b61b-24489200b016"
+        },
+        {
+          "dataVersion": "1.9.0.30",
+          "assetVersion": "1.9.0.30",
+          "assetHash": "823fe8f5-bffe-1087-d579-e8cd057777cf"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.10.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.10.0.2",
+          "assetVersion": "1.10.0.1",
+          "assetHash": "bfb2ac49-0a0b-0010-bbb2-4506003319e7"
+        },
+        {
+          "dataVersion": "1.10.0.5",
+          "assetVersion": "1.10.0.5",
+          "assetHash": "59b097a6-0142-0dc3-6e94-40556af45a4e"
+        },
+        {
+          "dataVersion": "1.10.0.10",
+          "assetVersion": "1.10.0.10",
+          "assetHash": "fdbdce6a-c95e-4fb6-d9f2-5a14338ad4fc"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.10.1",
+      "compatibilities": [
+        {
+          "dataVersion": "1.10.1.15",
+          "assetVersion": "1.10.1.15",
+          "assetHash": "44c9bc0f-612a-4a39-d04f-6d35112c17f4"
+        },
+        {
+          "dataVersion": "1.10.1.20",
+          "assetVersion": "1.10.1.20",
+          "assetHash": "c47bd546-17fc-4708-3853-188ad274572d"
+        },
+        {
+          "dataVersion": "1.10.1.21",
+          "assetVersion": "1.10.1.21",
+          "assetHash": "74062a9c-05b9-44e6-bf64-d5f2c4bb4824"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.10.3",
+      "compatibilities": [
+        {
+          "dataVersion": "1.10.3.30",
+          "assetVersion": "1.10.3.30",
+          "assetHash": "aa8b1605-83a0-4d28-9a13-99b9e3e7e6e5"
+        },
+        {
+          "dataVersion": "1.10.3.40",
+          "assetVersion": "1.10.3.40",
+          "assetHash": "63e1cd0c-b748-4495-80d0-01a8a3b2cf02"
+        },
+        {
+          "dataVersion": "1.10.3.50",
+          "assetVersion": "1.10.3.50",
+          "assetHash": "7a2d3330-f2ee-457c-aa5c-fe3b489da0c2"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.11.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.11.0.1",
+          "assetVersion": "1.11.0.1",
+          "assetHash": "3fdede01-da50-4e4b-9f42-ea460333f38c"
+        },
+        {
+          "dataVersion": "1.11.0.10",
+          "assetVersion": "1.11.0.10",
+          "assetHash": "a560c5ac-f3f1-45f6-b77e-57add380a650"
+        },
+        {
+          "dataVersion": "1.11.0.11",
+          "assetVersion": "1.11.0.11",
+          "assetHash": "3b2f6e00-1f2a-4af5-8d5b-04f1ad634415"
+        },
+        {
+          "dataVersion": "1.11.0.20",
+          "assetVersion": "1.11.0.20",
+          "assetHash": "e8773a01-46cb-460b-b3fc-47f0dde58573"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.11.1",
+      "compatibilities": [
+        {
+          "dataVersion": "1.11.1.25",
+          "assetVersion": "1.11.1.25",
+          "assetHash": "db32a6fd-fe82-4208-bb79-eff6f3e9fc48"
+        },
+        {
+          "dataVersion": "1.11.1.30",
+          "assetVersion": "1.11.1.30",
+          "assetHash": "54012c8e-281f-4942-985f-b1ee217c4aef"
+        },
+        {
+          "dataVersion": "1.11.1.40",
+          "assetVersion": "1.11.1.40",
+          "assetHash": "11f947f9-a6d8-4a44-809d-72c989504953"
+        },
+        {
+          "dataVersion": "1.11.1.50",
+          "assetVersion": "1.11.1.50",
+          "assetHash": "cf06103d-5324-487c-b3b0-5c1487134dea"
+        },
+        {
+          "dataVersion": "1.11.1.60",
+          "assetVersion": "1.11.1.60",
+          "assetHash": "d808ba44-da0e-49e1-aced-3aefe30c4c3f"
+        },
+        {
+          "dataVersion": "1.11.1.61",
+          "assetVersion": "1.11.1.60",
+          "assetHash": "d808ba44-da0e-49e1-aced-3aefe30c4c3f"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.12.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.12.0.0",
+          "assetVersion": "1.12.0.0",
+          "assetHash": "5c103a54-44d5-4e62-ac60-8665c4c098ba"
+        },
+        {
+          "dataVersion": "1.12.0.10",
+          "assetVersion": "1.12.0.10",
+          "assetHash": "1e76bde2-346f-406f-9551-8ca8a70e0e99"
+        },
+        {
+          "dataVersion": "1.12.0.20",
+          "assetVersion": "1.12.0.20",
+          "assetHash": "82504523-de4e-42be-993b-74e7d24b210d"
+        },
+        {
+          "dataVersion": "1.12.0.25",
+          "assetVersion": "1.12.0.25",
+          "assetHash": "53c3aae3-3de6-439a-b248-cef6e02d3c7e"
+        },
+        {
+          "dataVersion": "1.12.0.30",
+          "assetVersion": "1.12.0.30",
+          "assetHash": "c373af83-4b44-4446-a700-5315d2ba5703"
+        },
+        {
+          "dataVersion": "1.12.0.40",
+          "assetVersion": "1.12.0.40",
+          "assetHash": "6b84b29d-d025-4158-a71f-387b93028cc5"
+        },
+        {
+          "dataVersion": "1.12.0.50",
+          "assetVersion": "1.12.0.50",
+          "assetHash": "77cf4ef7-5687-1a6f-299e-c6b36527680f"
+        },
+        {
+          "dataVersion": "1.12.0.60",
+          "assetVersion": "1.12.0.60",
+          "assetHash": "ec6caeb2-6814-a748-9afb-087d1e995139"
+        }
+      ]
+    },
+    {
+      "appVersion": "1.13.0",
+      "compatibilities": [
+        {
+          "dataVersion": "1.13.0.0",
+          "assetVersion": "1.13.0.0",
+          "assetHash": "3e0e3386-7fe9-4b81-9e0c-cd8968badcc1"
+        },
+        {
+          "dataVersion": "1.13.0.10",
+          "assetVersion": "1.13.0.10",
+          "assetHash": "ddf17aae-fb22-06b0-d849-4ff0c8d9c10e"
+        },
+        {
+          "dataVersion": "1.13.0.11",
+          "assetVersion": "1.13.0.11",
+          "assetHash": "11c557dd-6e7c-7f10-b4b6-70102d8178c5"
+        },
+        {
+          "dataVersion": "1.13.0.12",
+          "assetVersion": "1.13.0.12",
+          "assetHash": "8b92a28f-041d-4509-6887-6242e36429b0"
+        },
+        {
+          "dataVersion": "1.13.0.15",
+          "assetVersion": "1.13.0.15",
+          "assetHash": "8ab39596-51f6-98d6-6466-97c7c78f37d7"
+        },
+        {
+          "dataVersion": "1.13.0.20",
+          "assetVersion": "1.13.0.20",
+          "assetHash": "11c557dd-6e7c-7f10-b4b6-70102d8178c5"
+        },
+        {
+          "dataVersion": "1.13.0.30",
+          "assetVersion": "1.13.0.30",
+          "assetHash": "c24648e7-7098-7228-d6b3-4160e1bfc05d"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.0.0",
+      "compatibilities": [
+        {
+          "dataVersion": "2.0.0.0",
+          "assetVersion": "2.0.0.0",
+          "assetHash": "90c68841-6e24-4427-b145-41990a5d3b1e"
+        },
+        {
+          "dataVersion": "2.0.0.10",
+          "assetVersion": "2.0.0.10",
+          "assetHash": "40df6836-078e-b470-bb80-36ab70298207"
+        },
+        {
+          "dataVersion": "2.0.0.15",
+          "assetVersion": "2.0.0.10",
+          "assetHash": "40df6836-078e-b470-bb80-36ab70298207"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.0.1",
+      "compatibilities": [
+        {
+          "dataVersion": "2.0.0.15",
+          "assetVersion": "2.0.0.10",
+          "assetHash": "40df6836-078e-b470-bb80-36ab70298207"
+        },
+        {
+          "dataVersion": "2.0.0.20",
+          "assetVersion": "2.0.0.20",
+          "assetHash": "d167a9c1-e661-c48d-2a70-22ae01c2cba5"
+        },
+        {
+          "dataVersion": "2.0.0.30",
+          "assetVersion": "2.0.0.30",
+          "assetHash": "301e83fd-8183-a215-63a8-198a2cb7f310"
+        },
+        {
+          "dataVersion": "2.0.0.40",
+          "assetVersion": "2.0.0.40",
+          "assetHash": "edd7e176-096a-2866-202a-58a70292e04d"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.0.5",
+      "compatibilities": [
+        {
+          "dataVersion": "2.0.0.40",
+          "assetVersion": "2.0.0.40",
+          "assetHash": "edd7e176-096a-2866-202a-58a70292e04d"
+        },
+        {
+          "dataVersion": "2.0.5.41",
+          "assetVersion": "2.0.0.40",
+          "assetHash": "edd7e176-096a-2866-202a-58a70292e04d"
+        },
+        {
+          "dataVersion": "2.0.5.50",
+          "assetVersion": "2.0.5.50",
+          "assetHash": "2031c9a3-2214-31ce-e021-57d8c545cb26"
+        },
+        {
+          "dataVersion": "2.0.5.55",
+          "assetVersion": "2.0.5.50",
+          "assetHash": "2031c9a3-2214-31ce-e021-57d8c545cb26"
+        },
+        {
+          "dataVersion": "2.0.5.60",
+          "assetVersion": "2.0.5.60",
+          "assetHash": "8e4282a8-a186-cf5b-f300-84df9cf52a7b"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.1.0",
+      "compatibilities": [
+        {
+          "dataVersion": "2.1.0.10",
+          "assetVersion": "2.1.0.10",
+          "assetHash": "e8e8638b-42ca-1441-f48c-3530bc77b7f6"
+        },
+        {
+          "dataVersion": "2.1.0.15",
+          "assetVersion": "2.1.0.15",
+          "assetHash": "4d5b0528-e75c-747e-eb35-7dab78468416"
+        },
+        {
+          "dataVersion": "2.1.0.20",
+          "assetVersion": "2.1.0.20",
+          "assetHash": "48ec079e-abbd-c9c1-b2d1-87b20be4e4f3"
+        },
+        {
+          "dataVersion": "2.1.0.30",
+          "assetVersion": "2.1.0.30",
+          "assetHash": "481c9d86-ae0a-ab99-2a6c-598981355181"
+        },
+        {
+          "dataVersion": "2.1.0.40",
+          "assetVersion": "2.1.0.40",
+          "assetHash": "8c224ce0-591b-0696-9f28-5adb417b710c"
+        },
+        {
+          "dataVersion": "2.1.0.50",
+          "assetVersion": "2.1.0.50",
+          "assetHash": "379bb6ed-e7cc-5df5-53a8-fdd95bf3b2a1"
+        },
+        {
+          "dataVersion": "2.1.0.51",
+          "assetVersion": "2.1.0.50",
+          "assetHash": "379bb6ed-e7cc-5df5-53a8-fdd95bf3b2a1"
+        },
+        {
+          "dataVersion": "2.1.0.60",
+          "assetVersion": "2.1.0.60",
+          "assetHash": "c57682f7-2865-c811-0716-b2911082d746"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.2.0",
+      "compatibilities": [
+        {
+          "dataVersion": "2.2.0.10",
+          "assetVersion": "2.2.0.10",
+          "assetHash": "b2e62e0f-f69c-0b17-868e-c0546580b526"
+        },
+        {
+          "dataVersion": "2.2.0.20",
+          "assetVersion": "2.2.0.10",
+          "assetHash": "b2e62e0f-f69c-0b17-868e-c0546580b526"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.2.1",
+      "compatibilities": [
+        {
+          "dataVersion": "2.2.1.0",
+          "assetVersion": "2.2.0.10",
+          "assetHash": "b2e62e0f-f69c-0b17-868e-c0546580b526"
+        },
+        {
+          "dataVersion": "2.2.1.30",
+          "assetVersion": "2.2.0.30",
+          "assetHash": "dff89254-df59-ad08-9125-2c9319eef785"
+        },
+        {
+          "dataVersion": "2.2.1.40",
+          "assetVersion": "2.2.0.40",
+          "assetHash": "b551bb01-0ebf-9fc4-bf37-0e66b5babf6d"
+        },
+        {
+          "dataVersion": "2.2.1.45",
+          "assetVersion": "2.2.0.45",
+          "assetHash": "8f641dc4-aec0-76cb-9f42-6ec7289aaa88"
+        },
+        {
+          "dataVersion": "2.2.1.46",
+          "assetVersion": "2.2.0.46",
+          "assetHash": "a138a597-f76e-72b4-df5d-25e37507e2fd"
+        },
+        {
+          "dataVersion": "2.2.1.50",
+          "assetVersion": "2.2.0.50",
+          "assetHash": "7fa4d687-2f9d-0c1f-2a17-cf7f2994714a"
+        },
+        {
+          "dataVersion": "2.2.2.60",
+          "assetVersion": "2.2.0.60",
+          "assetHash": "354de454-c430-8876-849c-52851c94a347"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.2.2",
+      "compatibilities": [
+        {
+          "dataVersion": "2.2.2.60",
+          "assetVersion": "2.2.0.60",
+          "assetHash": "354de454-c430-8876-849c-52851c94a347"
+        },
+        {
+          "dataVersion": "2.2.2.70",
+          "assetVersion": "2.2.0.70",
+          "assetHash": "a138a597-f76e-72b4-df5d-25e37507e2fd"
+        },
+        {
+          "dataVersion": "2.2.2.71",
+          "assetVersion": "2.2.0.71",
+          "assetHash": "2c11e2f9-61de-7506-320f-e32274d7b7d5"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.3.0",
+      "compatibilities": [
+        {
+          "dataVersion": "2.3.0.10",
+          "assetVersion": "2.3.0.10",
+          "assetHash": "a138a597-f76e-72b4-df5d-25e37507e2fd"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.3.1",
+      "compatibilities": [
+        {
+          "dataVersion": "2.3.0.12",
+          "assetVersion": "2.3.0.10",
+          "assetHash": "a138a597-f76e-72b4-df5d-25e37507e2fd"
+        },
+        {
+          "dataVersion": "2.3.0.15",
+          "assetVersion": "2.3.0.15",
+          "assetHash": "1c5d5157-4334-46d0-be85-f5b92842df1a"
+        },
+        {
+          "dataVersion": "2.3.0.20",
+          "assetVersion": "2.3.0.20",
+          "assetHash": "5a3cee97-b91b-c7d3-16b4-af5119558284"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.3.2",
+      "compatibilities": [
+        {
+          "dataVersion": "2.3.0.20",
+          "assetVersion": "2.3.0.20",
+          "assetHash": "5a3cee97-b91b-c7d3-16b4-af5119558284"
+        },
+        {
+          "dataVersion": "2.3.0.30",
+          "assetVersion": "2.3.0.30",
+          "assetHash": "270e78d1-1443-6a16-8ea4-9cc31aea1ba1"
+        },
+        {
+          "dataVersion": "2.3.0.35",
+          "assetVersion": "2.3.0.30",
+          "assetHash": "270e78d1-1443-6a16-8ea4-9cc31aea1ba1"
+        },
+        {
+          "dataVersion": "2.3.0.40",
+          "assetVersion": "2.3.0.40",
+          "assetHash": "7915ce4c-6fa4-fd6f-42af-9b41d06ee5f7"
+        },
+        {
+          "dataVersion": "2.3.0.45",
+          "assetVersion": "2.3.0.45",
+          "assetHash": "8b22db44-caad-b35d-4fa1-3b14e4d8687c"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.3.5",
+      "compatibilities": [
+        {
+          "dataVersion": "2.3.5.11",
+          "assetVersion": "2.3.5.10",
+          "assetHash": "59b61c36-1d09-b6d7-1921-233766dce4c1"
+        },
+        {
+          "dataVersion": "2.3.5.15",
+          "assetVersion": "2.3.5.15",
+          "assetHash": "9a46c152-30f6-60eb-471e-bb3e91ea16c0"
+        },
+        {
+          "dataVersion": "2.3.5.20",
+          "assetVersion": "2.3.5.20",
+          "assetHash": "d5b9333c-fedb-b300-4bb3-45686ce31713"
+        },
+        {
+          "dataVersion": "2.3.5.30",
+          "assetVersion": "2.3.5.30",
+          "assetHash": "ea13424a-e837-6033-e942-21f3eb0c740d"
+        },
+        {
+          "dataVersion": "2.3.5.41",
+          "assetVersion": "2.3.5.40",
+          "assetHash": "77ea55ef-e3b6-2fd5-0494-48c6b63a8fa6"
+        },
+        {
+          "dataVersion": "2.3.5.50",
+          "assetVersion": "2.3.5.50",
+          "assetHash": "92cce6f9-5ffd-8c1a-53b7-04a89bb471fb"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.4.0",
+      "compatibilities": [
+        {
+          "dataVersion": "2.4.0.2",
+          "assetVersion": "2.4.0.0",
+          "assetHash": "87b98340-b486-2689-eb4f-3253a23f0ac7"
+        },
+        {
+          "dataVersion": "2.4.0.10",
+          "assetVersion": "2.4.0.10",
+          "assetHash": "a5436be2-0b61-fb91-dba3-0fae1d15c222"
+        },
+        {
+          "dataVersion": "2.4.0.21",
+          "assetVersion": "2.4.0.20",
+          "assetHash": "a53f3282-a170-3879-c6d3-c05ff6ecb03b"
+        },
+        {
+          "dataVersion": "2.4.0.30",
+          "assetVersion": "2.4.0.30",
+          "assetHash": "1fd60e13-c11f-5e36-1040-21deef3ebbe3"
+        },
+        {
+          "dataVersion": "2.4.0.40",
+          "assetVersion": "2.4.0.40",
+          "assetHash": "2660cb62-4e18-3799-81e1-bc9ae6162624"
+        },
+        {
+          "dataVersion": "2.4.0.45",
+          "assetVersion": "2.4.0.45",
+          "assetHash": "ef1d77bd-561c-f8b2-9da8-3dcb602eaf72"
+        },
+        {
+          "dataVersion": "2.4.0.50",
+          "assetVersion": "2.4.0.50",
+          "assetHash": "1a9653a6-af02-d3a2-642f-519890dff647"
+        },
+        {
+          "dataVersion": "2.4.0.55",
+          "assetVersion": "2.4.0.55",
+          "assetHash": "a91c5622-e2d9-0b85-a66e-a6466c34b29f"
+        },
+        {
+          "dataVersion": "2.4.0.60",
+          "assetVersion": "2.4.0.60",
+          "assetHash": "419feacd-787c-1924-f6d5-834ad2a50fc7"
+        },
+        {
+          "dataVersion": "2.4.0.70",
+          "assetVersion": "2.4.0.70",
+          "assetHash": "4710fc65-a548-1948-6b20-ecd7628e95de"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.5.0",
+      "compatibilities": [
+        {
+          "dataVersion": "2.5.0.4",
+          "assetVersion": "2.5.0.0",
+          "assetHash": "15166f3c-aff1-c2ac-1f30-a3cb7dacdf98"
+        },
+        {
+          "dataVersion": "2.5.0.11",
+          "assetVersion": "2.5.0.10",
+          "assetHash": "4935bd6e-2954-f276-b7a0-f479632fa30f"
+        },
+        {
+          "dataVersion": "2.5.1.15",
+          "assetVersion": "2.5.0.15",
+          "assetHash": "1be9ec09-9385-ac3f-0b80-7fec8bf183a0"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.5.1",
+      "compatibilities": [
+        {
+          "dataVersion": "2.5.1.20",
+          "assetVersion": "2.5.0.20",
+          "assetHash": "9523fd76-03ba-cfb9-9625-d9ce5e78cda2"
+        },
+        {
+          "dataVersion": "2.5.2.25",
+          "assetVersion": "2.5.0.25",
+          "assetHash": "8051f0ee-1104-0988-2509-f18517412a2b"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.5.2",
+      "compatibilities": [
+        {
+          "dataVersion": "2.5.2.25",
+          "assetVersion": "2.5.0.25",
+          "assetHash": "8051f0ee-1104-0988-2509-f18517412a2b"
+        },
+        {
+          "dataVersion": "2.5.2.30",
+          "assetVersion": "2.5.0.30",
+          "assetHash": "08c6f007-281b-69d3-c5f1-f0cf849f7582"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.6.0",
+      "compatibilities": [
+        {
+          "dataVersion": "2.6.0.11",
+          "assetVersion": "2.6.0.10",
+          "assetHash": "560927ab-9231-268e-ea7b-39372ad75336"
+        },
+        {
+          "dataVersion": "2.6.0.15",
+          "assetVersion": "2.6.0.15",
+          "assetHash": "c417bde9-8077-62d9-fe5c-cda21cdf29c6"
+        },
+        {
+          "dataVersion": "2.6.1.21",
+          "assetVersion": "2.6.0.20",
+          "assetHash": "6b9bfe23-17a4-d3db-1de5-8fc3728aec9b"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.6.1",
+      "compatibilities": [
+        {
+          "dataVersion": "2.6.1.21",
+          "assetVersion": "2.6.0.20",
+          "assetHash": "6b9bfe23-17a4-d3db-1de5-8fc3728aec9b"
+        },
+        {
+          "dataVersion": "2.6.1.30",
+          "assetVersion": "2.6.0.30",
+          "assetHash": "74b888b0-12f5-5e7d-ba67-2c8ce8a16116"
+        },
+        {
+          "dataVersion": "2.6.1.42",
+          "assetVersion": "2.6.0.40",
+          "assetHash": "e9960d54-9781-bbe0-594c-b4cd18c85bb8"
+        },
+        {
+          "dataVersion": "2.6.1.53",
+          "assetVersion": "2.6.0.50",
+          "assetHash": "f4ff22a5-cb20-29d9-b041-97c37faf0d04"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.6.2",
+      "compatibilities": [
+        {
+          "dataVersion": "2.6.2.3",
+          "assetVersion": "2.6.2.0",
+          "assetHash": "aadb6099-a6e1-141b-ebda-73c8c8b4237b"
+        },
+        {
+          "dataVersion": "2.6.2.11",
+          "assetVersion": "2.6.2.10",
+          "assetHash": "01277619-0e56-b19c-6d98-85877ee0e21c"
+        },
+        {
+          "dataVersion": "2.6.2.21",
+          "assetVersion": "2.6.2.20",
+          "assetHash": "92a4b1ce-c7d5-3b6f-111a-bc07d0b9cf3a"
+        },
+        {
+          "dataVersion": "2.6.2.32",
+          "assetVersion": "2.6.2.30",
+          "assetHash": "b174beb2-594b-9b4a-f273-1ca6e3c40eee"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.7.0",
+      "compatibilities": [
+        {
+          "dataVersion": "2.7.0.6",
+          "assetVersion": "2.7.0.0",
+          "assetHash": "cc70b492-ac5c-0446-e7bc-b3b2f440897a"
+        },
+        {
+          "dataVersion": "2.7.0.15",
+          "assetVersion": "2.7.0.15",
+          "assetHash": "792258d5-482a-1931-d763-90536ffd3f99"
+        },
+        {
+          "dataVersion": "2.7.0.20",
+          "assetVersion": "2.7.0.20",
+          "assetHash": "9a8eadb0-1e97-4a09-df29-00084f24de74"
+        },
+        {
+          "dataVersion": "2.7.0.21",
+          "assetVersion": "2.7.0.20",
+          "assetHash": "9a8eadb0-1e97-4a09-df29-00084f24de74"
+        },
+        {
+          "dataVersion": "2.7.0.25",
+          "assetVersion": "2.7.0.25",
+          "assetHash": "c5480095-1324-98b9-09f3-d20da2d63537"
+        },
+        {
+          "dataVersion": "2.7.1.30",
+          "assetVersion": "2.7.0.30",
+          "assetHash": "72ab6fde-2459-df18-303f-c11cc6cf3176"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.7.1",
+      "compatibilities": [
+        {
+          "dataVersion": "2.7.1.32",
+          "assetVersion": "2.7.0.30",
+          "assetHash": "72ab6fde-2459-df18-303f-c11cc6cf3176"
+        },
+        {
+          "dataVersion": "2.7.1.35",
+          "assetVersion": "2.7.0.35",
+          "assetHash": "564123a5-e669-baee-05c8-1311569d1037"
+        },
+        {
+          "dataVersion": "2.7.1.40",
+          "assetVersion": "2.7.0.40",
+          "assetHash": "ce00a7f7-8589-c889-3ee7-0bb22e3563e7"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.7.5",
+      "compatibilities": [
+        {
+          "dataVersion": "2.7.5.6",
+          "assetVersion": "2.7.5.5",
+          "assetHash": "def057d1-5889-b547-a7c5-2508c370a645"
+        },
+        {
+          "dataVersion": "2.7.5.11",
+          "assetVersion": "2.7.5.10",
+          "assetHash": "74902817-a01c-1288-9fca-1c08ffb9ec58"
+        },
+        {
+          "dataVersion": "2.7.5.15",
+          "assetVersion": "2.7.5.15",
+          "assetHash": "15075f37-80e4-11e9-b8a8-19e9c755dad3"
+        },
+        {
+          "dataVersion": "2.7.5.20",
+          "assetVersion": "2.7.5.20",
+          "assetHash": "c8fe448f-322d-f369-447b-7d15d6a85cce"
+        },
+        {
+          "dataVersion": "2.7.5.30",
+          "assetVersion": "2.7.5.30",
+          "assetHash": "8908aaca-a929-36e0-82b2-295c9403c62c"
+        },
+        {
+          "dataVersion": "2.7.5.41",
+          "assetVersion": "2.7.5.40",
+          "assetHash": "62bc18ad-5435-55c8-ea1d-6d71d4decc81"
+        },
+        {
+          "dataVersion": "2.8.0.10",
+          "assetVersion": "2.8.0.10",
+          "assetHash": "68a50999-58e3-253f-98e8-639d605a5be8"
+        },
+        {
+          "dataVersion": "2.8.0.15",
+          "assetVersion": "2.8.0.10",
+          "assetHash": "68a50999-58e3-253f-98e8-639d605a5be8"
+        }
+      ]
+    },
+    {
+      "appVersion": "2.8.0",
+      "compatibilities": [
+        {
+          "dataVersion": "2.8.0.15",
+          "assetVersion": "2.8.0.10",
+          "assetHash": "68a50999-58e3-253f-98e8-639d605a5be8"
+        },
+        {
+          "dataVersion": "2.8.0.20",
+          "assetVersion": "2.8.0.20",
+          "assetHash": "6d70497d-ea16-630d-e5dd-df8426d49679"
+        },
+        {
+          "dataVersion": "2.8.0.30",
+          "assetVersion": "2.8.0.30",
+          "assetHash": "a1bc7df6-370e-4deb-4b06-82dbb83a4f1b"
+        },
+        {
+          "dataVersion": "2.8.0.40",
+          "assetVersion": "2.8.0.40",
+          "assetHash": "0b56d121-836e-36a7-0dcc-396049846bfb"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.0.0",
+      "compatibilities": [
+        {
+          "dataVersion": "3.0.0.11",
+          "assetVersion": "3.0.0.10",
+          "assetHash": "7f9ede78-141a-8f7c-8325-8309e3a2acc7"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.0.1",
+      "compatibilities": [
+        {
+          "dataVersion": "3.0.1.15",
+          "assetVersion": "3.0.0.15",
+          "assetHash": "d3d7d4f0-e967-2f5a-111b-33eb8763f98a"
+        },
+        {
+          "dataVersion": "3.0.1.20",
+          "assetVersion": "3.0.0.20",
+          "assetHash": "cfd0d740-3699-b771-0de3-0b66fcb1c0b3"
+        },
+        {
+          "dataVersion": "3.0.1.21",
+          "assetVersion": "3.0.0.21",
+          "assetHash": "973be4c4-7b5d-37d0-6ebe-a4de731600e8"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.0.5",
+      "compatibilities": [
+        {
+          "dataVersion": "3.0.5.1",
+          "assetVersion": "3.0.5.0",
+          "assetHash": "f633171f-8b3d-5088-0490-c92f60fc0d45"
+        },
+        {
+          "dataVersion": "3.0.5.11",
+          "assetVersion": "3.0.5.10",
+          "assetHash": "3ff3e488-6897-5161-d6a8-78a495b6c490"
+        },
+        {
+          "dataVersion": "3.0.5.21",
+          "assetVersion": "3.0.5.20",
+          "assetHash": "968ebd55-8687-aa0a-aadf-87808aeaafb2"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.1.0",
+      "compatibilities": [
+        {
+          "dataVersion": "3.1.0.11",
+          "assetVersion": "3.1.0.10",
+          "assetHash": "7ff20a98-244f-6f2e-9df3-45b933c9d12f"
+        },
+        {
+          "dataVersion": "3.1.0.12",
+          "assetVersion": "3.1.0.12",
+          "assetHash": "d5b9a899-0e3e-5f9d-ec3f-2a9af2a2cfa2"
+        },
+        {
+          "dataVersion": "3.1.0.15",
+          "assetVersion": "3.1.0.15",
+          "assetHash": "114e5f8f-2d12-039b-6394-6a257cadda97"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.1.1",
+      "compatibilities": [
+        {
+          "dataVersion": "3.1.1.20",
+          "assetVersion": "3.1.0.20",
+          "assetHash": "bed3dffa-7c33-732d-b2eb-0494a3cc8e1a"
+        },
+        {
+          "dataVersion": "3.1.1.30",
+          "assetVersion": "3.1.0.30",
+          "assetHash": "e05a24a3-b34b-6de5-0a1c-fdba7e073e95"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.1.5",
+      "compatibilities": [
+        {
+          "dataVersion": "3.1.5.10",
+          "assetVersion": "3.1.5.10",
+          "assetHash": "6dd46191-b3e4-27d7-7d45-14f9c6c9e89a"
+        },
+        {
+          "dataVersion": "3.1.5.20",
+          "assetVersion": "3.1.5.20",
+          "assetHash": "fc404b34-cef8-4ddf-b1c7-3f41ee29f6fd"
+        },
+        {
+          "dataVersion": "3.1.5.31",
+          "assetVersion": "3.1.5.30",
+          "assetHash": "ae288184-9c50-46d0-3d32-316903774c8f"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.2.0",
+      "compatibilities": [
+        {
+          "dataVersion": "3.2.0.2",
+          "assetVersion": "3.2.0.0",
+          "assetHash": "25e5e66c-400c-acd2-e745-44e597e4f1ac"
+        },
+        {
+          "dataVersion": "3.2.0.11",
+          "assetVersion": "3.2.0.10",
+          "assetHash": "86bb48ac-ef39-4b74-ae6f-92d289106b8e"
+        },
+        {
+          "dataVersion": "3.2.0.21",
+          "assetVersion": "3.2.0.20",
+          "assetHash": "c3f391ee-e449-9c06-6efa-5c67c86b0824"
+        },
+        {
+          "dataVersion": "3.2.0.22",
+          "assetVersion": "3.2.0.20",
+          "assetHash": "c3f391ee-e449-9c06-6efa-5c67c86b0824"
+        },
+        {
+          "dataVersion": "3.2.0.30",
+          "assetVersion": "3.2.0.30",
+          "assetHash": "2d458209-86ca-fffc-e0b1-b9cb2822062c"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.3.0",
+      "compatibilities": [
+        {
+          "dataVersion": "3.3.1.12",
+          "assetVersion": "3.3.0.10",
+          "assetHash": "3180fa6b-a77f-1095-6fb9-46c8f0f55b0b"
+        },
+        {
+          "dataVersion": "3.3.1.15",
+          "assetVersion": "3.3.0.15",
+          "assetHash": "bb61a944-8cf3-ccec-d2b4-791218bbf598"
+        },
+        {
+          "dataVersion": "3.3.1.20",
+          "assetVersion": "3.3.0.20",
+          "assetHash": "8fd5e993-0146-c881-8902-4ed113efcdbf"
+        },
+        {
+          "dataVersion": "3.3.1.31",
+          "assetVersion": "3.3.0.30",
+          "assetHash": "69fb70a9-8da9-f76e-df69-7b713419e796"
+        },
+        {
+          "dataVersion": "3.3.1.41",
+          "assetVersion": "3.3.0.40",
+          "assetHash": "3ab0a649-2414-7f08-0bd3-10052c258cce"
+        },
+        {
+          "dataVersion": "3.3.1.50",
+          "assetVersion": "3.3.0.50",
+          "assetHash": "8cdf9184-731e-c749-0040-3bc7d9222328"
+        },
+        {
+          "dataVersion": "3.3.1.55",
+          "assetVersion": "3.3.0.55",
+          "assetHash": "1778ca3d-614c-b494-c407-0541dfee7b9d"
+        },
+        {
+          "dataVersion": "3.3.1.57",
+          "assetVersion": "3.3.0.57",
+          "assetHash": "2227028b-7139-849b-169a-1e078655e5ae"
+        },
+        {
+          "dataVersion": "3.3.1.60",
+          "assetVersion": "3.3.0.60",
+          "assetHash": "68282af9-d44b-f428-9ff2-2b17e8679c72"
+        },
+        {
+          "dataVersion": "3.3.1.65",
+          "assetVersion": "3.3.0.65",
+          "assetHash": "a8333852-60ff-6155-fb0d-70a43cc051be"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.4.0",
+      "compatibilities": [
+        {
+          "dataVersion": "3.4.0.10",
+          "assetVersion": "3.4.0.10",
+          "assetHash": "f0719290-8ce1-3b20-5090-7a5f81c028d9"
+        },
+        {
+          "dataVersion": "3.4.0.11",
+          "assetVersion": "3.4.0.11",
+          "assetHash": "0b2336ed-c4fb-b880-0771-df70676c6902"
+        },
+        {
+          "dataVersion": "3.4.0.16",
+          "assetVersion": "3.4.0.15",
+          "assetHash": "216adddf-dcaa-6ce2-2650-ae4c85bc5365"
+        },
+        {
+          "dataVersion": "3.4.0.17",
+          "assetVersion": "3.4.0.15",
+          "assetHash": "216adddf-dcaa-6ce2-2650-ae4c85bc5365"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.4.1",
+      "compatibilities": [
+        {
+          "dataVersion": "3.4.1.20",
+          "assetVersion": "3.4.0.20",
+          "assetHash": "5adba17b-7749-19e6-6470-e6748099f9f9"
+        },
+        {
+          "dataVersion": "3.4.1.30",
+          "assetVersion": "3.4.0.30",
+          "assetHash": "e2d93c20-fbe7-8361-90c5-553340603673"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.5.0",
+      "compatibilities": [
+        {
+          "dataVersion": "3.5.0.10",
+          "assetVersion": "3.5.0.10",
+          "assetHash": null
+        },
+        {
+          "dataVersion": "3.5.0.10",
+          "assetVersion": "3.5.0.25",
+          "assetHash": "9a5e2be1-0502-24c6-389e-b79b6a24ec0b"
+        },
+        {
+          "dataVersion": "3.5.0.25",
+          "assetVersion": "3.5.0.25",
+          "assetHash": "9a5e2be1-0502-24c6-389e-b79b6a24ec0b"
+        },
+        {
+          "dataVersion": "3.5.0.25",
+          "assetVersion": "3.5.0.30",
+          "assetHash": "6f6e7b48-20ee-b174-0984-f4e28fb36cc2"
+        },
+        {
+          "dataVersion": "3.5.0.30",
+          "assetVersion": "3.5.0.30",
+          "assetHash": "6f6e7b48-20ee-b174-0984-f4e28fb36cc2"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.6.0",
+      "compatibilities": [
+        {
+          "dataVersion": "3.6.0.10",
+          "assetVersion": "3.6.0.10",
+          "assetHash": "153ecf27-2b24-e689-a145-00035720241f"
+        },
+        {
+          "dataVersion": "3.6.0.20",
+          "assetVersion": "3.6.0.20",
+          "assetHash": "d418a1ad-fb47-c7a1-f6ae-020eefe8e618"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.6.5",
+      "compatibilities": [
+        {
+          "dataVersion": "3.6.5.11",
+          "assetVersion": "3.6.5.10",
+          "assetHash": "e6763728-edef-6d55-a0d5-9d1204e1fc1b"
+        },
+        {
+          "dataVersion": "3.6.5.21",
+          "assetVersion": "3.6.5.20",
+          "assetHash": "a22c24da-889b-000a-808f-40c826b58a26"
+        },
+        {
+          "dataVersion": "3.6.5.31",
+          "assetVersion": "3.6.5.30",
+          "assetHash": "93753652-96ea-6d97-7c2a-8dcae8d48047"
+        },
+        {
+          "dataVersion": "3.6.5.35",
+          "assetVersion": "3.6.5.35",
+          "assetHash": "ab94f7b4-1cc5-c2cb-955f-f778dcb95e49"
+        },
+        {
+          "dataVersion": "3.6.5.41",
+          "assetVersion": "3.6.5.40",
+          "assetHash": "2a4eb035-80b8-2fce-6ca0-52300ae47100"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.7.0",
+      "compatibilities": [
+        {
+          "dataVersion": "3.7.0.11",
+          "assetVersion": "3.7.0.10",
+          "assetHash": "5387de66-df25-f0ec-b470-288f5452509b"
+        },
+        {
+          "dataVersion": "3.7.0.15",
+          "assetVersion": "3.7.0.15",
+          "assetHash": "9d403c08-4ede-d3d8-2ac8-822640f0ead8"
+        },
+        {
+          "dataVersion": "3.7.0.20",
+          "assetVersion": "3.7.0.20",
+          "assetHash": "90ad41b6-d3cf-c405-759d-b46c088c62d1"
+        },
+        {
+          "dataVersion": "3.7.0.25",
+          "assetVersion": "3.7.0.25",
+          "assetHash": "fb8e8f7a-fbf0-abbb-692c-73f2efb80b5c"
+        },
+        {
+          "dataVersion": "3.7.0.30",
+          "assetVersion": "3.7.0.30",
+          "assetHash": "b304c07b-b739-bafb-6bf9-31a5221383de"
+        },
+        {
+          "dataVersion": "3.7.0.35",
+          "assetVersion": "3.7.0.35",
+          "assetHash": "90286e88-9597-2d34-0112-05f2c250ad47"
+        },
+        {
+          "dataVersion": "3.7.0.40",
+          "assetVersion": "3.7.0.40",
+          "assetHash": "8586516e-d9ea-2805-b801-2a48a5d5f335"
+        },
+        {
+          "dataVersion": "3.7.0.45",
+          "assetVersion": "3.7.0.45",
+          "assetHash": "c161abcf-8f8d-54d3-4f35-68ae855d2fff"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.8.0",
+      "compatibilities": [
+        {
+          "dataVersion": "3.8.0.10",
+          "assetVersion": "3.8.0.10",
+          "assetHash": "6909e71a-1ff7-dff7-a58c-9c219380245b"
+        },
+        {
+          "dataVersion": "3.8.0.20",
+          "assetVersion": "3.8.0.20",
+          "assetHash": "3da55723-8744-74af-70b7-681cc2d14864"
+        },
+        {
+          "dataVersion": "3.8.0.25",
+          "assetVersion": "3.8.0.25",
+          "assetHash": "12dbaa93-7373-9c5c-360d-9c0e641a1f48"
+        },
+        {
+          "dataVersion": "3.8.0.30",
+          "assetVersion": "3.8.0.30",
+          "assetHash": "e897c8d9-b784-a57b-e1e9-0169809f8157"
+        }
+      ]
+    },
+    {
+      "appVersion": "3.8.1",
+      "compatibilities": [
+        {
+          "dataVersion": "3.8.0.30",
+          "assetVersion": "3.8.0.30",
+          "assetHash": "e897c8d9-b784-a57b-e1e9-0169809f8157"
+        },
+        {
+          "dataVersion": "3.8.0.40",
+          "assetVersion": "3.8.0.40",
+          "assetHash": "724fed30-70ab-446e-263e-bc90dbb38d3c"
+        },
+        {
+          "dataVersion": "3.8.0.50",
+          "assetVersion": "3.8.0.50",
+          "assetHash": "ed5ef4a7-ea9b-b5cd-dd3f-4e82e219c64e"
+        }
+      ]
+    },
+    {
+      "appVersion": "4.0.0",
+      "compatibilities": [
+        {
+          "dataVersion": "4.0.0.5",
+          "assetVersion": "4.0.0.5",
+          "assetHash": "ab434ce4-25bc-b3c9-f428-c8193bc57f25"
+        },
+        {
+          "dataVersion": "4.0.0.11",
+          "assetVersion": "4.0.0.10",
+          "assetHash": "595dcf09-3774-7986-1a3b-a678101db516"
+        },
+        {
+          "dataVersion": "4.0.0.12",
+          "assetVersion": "4.0.0.10",
+          "assetHash": "595dcf09-3774-7986-1a3b-a678101db516"
+        },
+        {
+          "dataVersion": "4.0.0.15",
+          "assetVersion": "4.0.0.15",
+          "assetHash": "685908b6-5c9b-bf04-75f4-d9ba88062d26"
+        },
+        {
+          "dataVersion": "4.0.0.20",
+          "assetVersion": "4.0.0.20",
+          "assetHash": "742b54ba-1677-284b-012e-b73a0e0536de"
+        },
+        {
+          "dataVersion": "4.0.0.21",
+          "assetVersion": "4.0.0.20",
+          "assetHash": "742b54ba-1677-284b-012e-b73a0e0536de"
+        },
+        {
+          "dataVersion": "4.0.0.25",
+          "assetVersion": "4.0.0.25",
+          "assetHash": "99501be3-d208-0b5c-0c21-6a53be9f7f96"
+        },
+        {
+          "dataVersion": "4.0.0.31",
+          "assetVersion": "4.0.0.30",
+          "assetHash": "80d61b72-3336-b4ce-7892-8f48c92f6901"
+        },
+        {
+          "dataVersion": "4.0.0.32",
+          "assetVersion": "4.0.0.32",
+          "assetHash": "fe7de82f-2114-8fe1-a7f2-3adc69971641"
+        },
+        {
+          "dataVersion": "4.0.0.40",
+          "assetVersion": "4.0.0.40",
+          "assetHash": "2570cdf1-7ca1-fbd1-44cd-f7d0c7345a65"
+        }
+      ]
+    },
+    {
+      "appVersion": "4.0.5",
+      "compatibilities": [
+        {
+          "dataVersion": "4.0.5.10",
+          "assetVersion": "4.0.5.10",
+          "assetHash": "bf6348d5-1f26-dcfa-36d1-1c4c8ae85b4a"
+        },
+        {
+          "dataVersion": "4.0.5.20",
+          "assetVersion": "4.0.5.20",
+          "assetHash": "dd51e6e1-e316-e120-fc32-b89ce796b6b0"
+        }
+      ]
+    },
+    {
+      "appVersion": "4.1.0",
+      "compatibilities": [
+        {
+          "dataVersion": "4.1.0.10",
+          "assetVersion": "4.1.0.10",
+          "assetHash": "18609790-2290-196b-677d-2be93fe15f83"
+        },
+        {
+          "dataVersion": "4.1.0.11",
+          "assetVersion": "4.1.0.10",
+          "assetHash": "18609790-2290-196b-677d-2be93fe15f83"
+        },
+        {
+          "dataVersion": "4.1.0.21",
+          "assetVersion": "4.1.0.20",
+          "assetHash": "29dae1e4-036a-dc21-c2de-4631c42dc553"
+        }
+      ]
+    },
+    {
+      "appVersion": "4.1.1",
+      "compatibilities": [
+        {
+          "dataVersion": "4.1.0.21",
+          "assetVersion": "4.1.0.20",
+          "assetHash": "29dae1e4-036a-dc21-c2de-4631c42dc553"
+        },
+        {
+          "dataVersion": "4.1.0.30",
+          "assetVersion": "4.1.0.30",
+          "assetHash": "9fbcff0d-38f8-ec6c-3aa0-2c7c7759d18a"
+        },
+        {
+          "dataVersion": "4.1.0.35",
+          "assetVersion": "4.1.0.35",
+          "assetHash": "d5be2c9d-7139-e361-816a-927049cbce2e"
+        },
+        {
+          "dataVersion": "4.1.0.41",
+          "assetVersion": "4.1.0.40",
+          "assetHash": "cd9238b2-8eb5-5ac6-81b4-46bf07209f77"
+        },
+        {
+          "dataVersion": "4.1.0.50",
+          "assetVersion": "4.1.0.50",
+          "assetHash": "164160ba-8703-af1d-4457-35f93f6c73a9"
+        },
+        {
+          "dataVersion": "4.1.0.60",
+          "assetVersion": "4.1.0.60",
+          "assetHash": "c1644620-07b7-e01e-e163-adda6d1f44bd"
+        },
+        {
+          "dataVersion": "4.1.0.70",
+          "assetVersion": "4.1.0.70",
+          "assetHash": "b5689729-3f10-181f-f9e4-962afad9c3cc"
+        },
+        {
+          "dataVersion": "4.1.0.81",
+          "assetVersion": "4.1.0.80",
+          "assetHash": "1e92dcee-f2e7-1401-d5bd-5627098af476"
+        }
+      ]
+    },
+    {
+      "appVersion": "5.0.0",
+      "compatibilities": [
+        {
+          "dataVersion": "5.0.0.14",
+          "assetVersion": "5.0.0.10",
+          "assetHash": "310e3829-0b03-a8f9-e9d4-1122db6213bf"
+        },
+        {
+          "dataVersion": "5.0.0.15",
+          "assetVersion": "5.0.0.10",
+          "assetHash": "310e3829-0b03-a8f9-e9d4-1122db6213bf"
+        },
+        {
+          "dataVersion": "5.0.0.21",
+          "assetVersion": "5.0.0.21",
+          "assetHash": "f7fe905c-89fe-1061-a53b-9d8e664b9ba6"
+        },
+        {
+          "dataVersion": "5.0.0.22",
+          "assetVersion": "5.0.0.21",
+          "assetHash": "f7fe905c-89fe-1061-a53b-9d8e664b9ba6"
+        },
+        {
+          "dataVersion": "5.0.0.33",
+          "assetVersion": "5.0.0.31",
+          "assetHash": "e5b8be37-1f48-79d0-b901-3dd07b511982"
+        }
+      ]
+    },
+    {
+      "appVersion": "5.0.2",
+      "compatibilities": [
+        {
+          "dataVersion": "5.0.0.33",
+          "assetVersion": "5.0.0.31",
+          "assetHash": "e5b8be37-1f48-79d0-b901-3dd07b511982"
+        },
+        {
+          "dataVersion": "5.0.0.42",
+          "assetVersion": "5.0.0.41",
+          "assetHash": "6caee631-9a5f-0cba-4882-6eb515e8238f"
+        },
+        {
+          "dataVersion": "5.0.0.43",
+          "assetVersion": "5.0.0.41",
+          "assetHash": "6caee631-9a5f-0cba-4882-6eb515e8238f"
+        },
+        {
+          "dataVersion": "5.0.0.45",
+          "assetVersion": "5.0.0.45",
+          "assetHash": "6082824a-b5fa-ae9a-cf9e-d2cce75490ba"
+        },
+        {
+          "dataVersion": "5.0.0.51",
+          "assetVersion": "5.0.0.50",
+          "assetHash": "35135b47-eca8-b7f4-4e0c-78eda0c66b25"
+        },
+        {
+          "dataVersion": "5.0.0.62",
+          "assetVersion": "5.0.0.60",
+          "assetHash": "3a98432d-2e3b-0bfb-6a9a-3ebcc8b24387"
+        },
+        {
+          "dataVersion": "5.0.0.71",
+          "assetVersion": "5.0.0.70",
+          "assetHash": "0117efa6-79be-6b3a-43bd-7f470b7002c4"
+        }
+      ]
+    },
+    {
+      "appVersion": "5.1.0",
+      "compatibilities": [
+        {
+          "dataVersion": "5.1.0.10",
+          "assetVersion": "5.1.0.10",
+          "assetHash": "4a901f03-90fc-a3ff-9576-5d34f72322f6"
+        },
+        {
+          "dataVersion": "5.1.0.22",
+          "assetVersion": "5.1.0.20",
+          "assetHash": "cddfb6b2-6dd0-fc6a-f07c-47721628e5d8"
+        },
+        {
+          "dataVersion": "5.1.0.32",
+          "assetVersion": "5.1.0.30",
+          "assetHash": "2f3825bf-c9bc-4f16-ce91-de7809782aa9"
+        }
+      ]
+    },
+    {
+      "appVersion": "5.1.1",
+      "compatibilities": [
+        {
+          "dataVersion": "5.1.0.41",
+          "assetVersion": "5.1.0.40",
+          "assetHash": "6d431de4-25f3-f7a6-6f4f-fe55970461b9"
+        },
+        {
+          "dataVersion": "5.1.0.42",
+          "assetVersion": "5.1.0.40",
+          "assetHash": "6d431de4-25f3-f7a6-6f4f-fe55970461b9"
+        },
+        {
+          "dataVersion": "5.1.0.53",
+          "assetVersion": "5.1.0.50",
+          "assetHash": "c209e3f0-95ac-4c54-360c-5d218ba8dd6f"
+        },
+        {
+          "dataVersion": "5.1.0.56",
+          "assetVersion": "5.1.0.55",
+          "assetHash": "a923d9c4-3da8-fca2-c8c3-cb3e8a0c858c"
+        },
+        {
+          "dataVersion": "5.1.0.60",
+          "assetVersion": "5.1.0.60",
+          "assetHash": "74e0f354-81b4-32aa-1d45-a7cec042ea43"
+        },
+        {
+          "dataVersion": "5.1.0.71",
+          "assetVersion": "5.1.0.70",
+          "assetHash": "1ee4fb21-6ac8-c2c7-379f-644cf0348a40"
+        },
+        {
+          "dataVersion": "5.1.0.75",
+          "assetVersion": "5.1.0.75",
+          "assetHash": "216d86b1-1646-0c83-1abd-864c0042ad91"
+        },
+        {
+          "dataVersion": "5.1.0.80",
+          "assetVersion": "5.1.0.80",
+          "assetHash": "fb0406e3-6b5b-e2bb-2102-58b138455e4e"
+        }
+      ]
+    },
+    {
+      "appVersion": "5.2.0",
+      "compatibilities": [
+        {
+          "dataVersion": "5.2.0.21",
+          "assetVersion": "5.2.0.20",
+          "assetHash": "c46c4443-d31d-7611-1264-9424854a052b"
+        },
+        {
+          "dataVersion": "5.2.0.30",
+          "assetVersion": "5.2.0.30",
+          "assetHash": "ab777c3f-61d2-a963-ee8a-1adf7ef72fd9"
+        },
+        {
+          "dataVersion": "5.2.0.40",
+          "assetVersion": "5.2.0.40",
+          "assetHash": "1fb77466-98a2-d091-100b-b84356531593"
+        },
+        {
+          "dataVersion": "5.2.0.50",
+          "assetVersion": "5.2.0.50",
+          "assetHash": "2dd28f95-9550-80a5-2990-d32b647aeb17"
+        },
+        {
+          "dataVersion": "5.2.0.60",
+          "assetVersion": "5.2.0.60",
+          "assetHash": "61f5ea86-1f33-3c3a-a095-8e9a606f6e21"
+        }
+      ]
+    },
+    {
+      "appVersion": "5.3.0",
+      "compatibilities": [
+        {
+          "dataVersion": "5.3.0.11",
+          "assetVersion": "5.3.0.10",
+          "assetHash": "b4dd58c6-ee2a-6489-17c1-4dfcdf54e195"
+        },
+        {
+          "dataVersion": "5.3.0.20",
+          "assetVersion": "5.3.0.20",
+          "assetHash": "09c44369-c2e9-8045-6bd3-f5a55b3983ad"
+        },
+        {
+          "dataVersion": "5.3.0.31",
+          "assetVersion": "5.3.0.30",
+          "assetHash": "d6717aef-76fc-c2f0-bfde-d464fcccbd56"
+        },
+        {
+          "dataVersion": "5.3.0.40",
+          "assetVersion": "5.3.0.40",
+          "assetHash": "1426e6bb-1c60-9ebb-3cff-487a8b803cbd"
+        },
+        {
+          "dataVersion": "5.3.0.50",
+          "assetVersion": "5.3.0.50",
+          "assetHash": "895446de-314b-fef2-d721-36e0da96a1d1"
+        },
+        {
+          "dataVersion": "5.3.0.60",
+          "assetVersion": "5.3.0.60",
+          "assetHash": "59248e66-7817-3677-141e-655e87b8b1a7"
+        },
+        {
+          "dataVersion": "5.3.0.70",
+          "assetVersion": "5.3.0.70",
+          "assetHash": "ae740e7c-3517-c7bc-f50d-b65990f78ccf"
+        },
+        {
+          "dataVersion": "5.3.0.80",
+          "assetVersion": "5.3.0.80",
+          "assetHash": "b84e5c96-50b5-00bf-c51c-b975eb78307f"
+        },
+        {
+          "dataVersion": "5.3.0.90",
+          "assetVersion": "5.3.0.90",
+          "assetHash": "7f2ebd91-ce39-6ea2-20b2-e05d2872e9e6"
+        },
+        {
+          "dataVersion": "5.3.0.100",
+          "assetVersion": "5.3.0.100",
+          "assetHash": "03ceb7e5-02d7-e098-7f71-05fe41df7b45"
+        }
+      ]
+    },
+    {
+      "appVersion": "5.4.0",
+      "compatibilities": [
+        {
+          "dataVersion": "5.4.0.10",
+          "assetVersion": "5.4.0.10",
+          "assetHash": "e3a25b35-9881-ae53-74ab-bd6f245293fe"
+        },
+        {
+          "dataVersion": "5.4.0.20",
+          "assetVersion": "5.4.0.20",
+          "assetHash": "6eb99a7b-1994-780c-5ad7-2525da95f7ca"
+        },
+        {
+          "dataVersion": "5.4.0.30",
+          "assetVersion": "5.4.0.30",
+          "assetHash": "07b10f79-96a6-c405-5f89-284881c907e7"
+        },
+        {
+          "dataVersion": "5.4.0.32",
+          "assetVersion": "5.4.0.30",
+          "assetHash": "07b10f79-96a6-c405-5f89-284881c907e7"
+        },
+        {
+          "dataVersion": "5.4.0.40",
+          "assetVersion": "5.4.0.40",
+          "assetHash": "bf54e66f-cb66-a512-ccf0-af71cc6814dc"
+        },
+        {
+          "dataVersion": "5.4.0.50",
+          "assetVersion": "5.4.0.50",
+          "assetHash": "51e9dc10-5f54-b643-77a4-ed29bcc83750"
+        }
+      ]
+    },
+    {
+      "appVersion": "5.5.0",
+      "compatibilities": [
+        {
+          "dataVersion": "5.5.0.11",
+          "assetVersion": "5.5.0.10",
+          "assetHash": "18fbc453-c50f-1806-b82a-1e9c16ddb5f3"
+        },
+        {
+          "dataVersion": "5.5.0.23",
+          "assetVersion": "5.5.0.20",
+          "assetHash": "2dae2ab5-65c8-fad5-fdf2-0247247c654d"
+        },
+        {
+          "dataVersion": "5.5.0.31",
+          "assetVersion": "5.5.0.30",
+          "assetHash": "888edeaf-461a-8618-d79a-b2e28cf354a8"
+        },
+        {
+          "dataVersion": "5.5.0.40",
+          "assetVersion": "5.5.0.40",
+          "assetHash": "15ba21bb-9c18-db11-0201-da37ca6f8c48"
+        },
+        {
+          "dataVersion": "5.5.0.45",
+          "assetVersion": "5.5.0.40",
+          "assetHash": "15ba21bb-9c18-db11-0201-da37ca6f8c48"
+        },
+        {
+          "dataVersion": "5.5.0.51",
+          "assetVersion": "5.5.0.50",
+          "assetHash": "d61f2064-40c4-fc34-7789-2c9871677560"
+        }
+      ]
+    },
+    {
+      "appVersion": "5.5.1",
+      "compatibilities": [
+        {
+          "dataVersion": "5.5.1.61",
+          "assetVersion": "5.5.1.60",
+          "assetHash": "bcd529e9-a4d9-2a91-f325-0f8424c85327"
+        },
+        {
+          "dataVersion": "5.5.1.70",
+          "assetVersion": "5.5.1.70",
+          "assetHash": "81eaf0ff-1761-631a-6935-a042dea35e20"
+        },
+        {
+          "dataVersion": "5.5.1.80",
+          "assetVersion": "5.5.1.80",
+          "assetHash": "44e5ebc1-aa77-49b6-3339-ac27c2886c97"
+        },
+        {
+          "dataVersion": "5.5.1.90",
+          "assetVersion": "5.5.1.90",
+          "assetHash": "695c4890-72e0-1916-0c52-6594aca30215"
+        },
+        {
+          "dataVersion": "5.5.1.100",
+          "assetVersion": "5.5.1.100",
+          "assetHash": "a6e57c00-eaee-f2ad-266a-a27d068bd7b1"
+        }
+      ]
+    },
+    {
+      "appVersion": "5.6.0",
+      "compatibilities": [
+        {
+          "dataVersion": "5.6.0.10",
+          "assetVersion": "5.6.0.10",
+          "assetHash": "5128d863-4136-f87a-20c8-4537ac7ad786"
+        },
+        {
+          "dataVersion": "5.6.0.20",
+          "assetVersion": "5.6.0.20",
+          "assetHash": "0b183a4c-1f7f-95dc-febf-f90b86898157"
+        },
+        {
+          "dataVersion": "5.6.0.25",
+          "assetVersion": "5.6.0.25",
+          "assetHash": "e6a6073c-fa3f-29fc-45c8-c373a77ee5b2"
+        },
+        {
+          "dataVersion": "5.6.0.30",
+          "assetVersion": "5.6.0.30",
+          "assetHash": "5242f35c-e32d-bafb-a488-74b247052713"
+        },
+        {
+          "dataVersion": "5.6.0.40",
+          "assetVersion": "5.6.0.40",
+          "assetHash": "84439cdf-7ad2-28c2-f43b-51818113368c"
+        },
+        {
+          "dataVersion": "5.6.0.50",
+          "assetVersion": "5.6.0.50",
+          "assetHash": "2f4808f3-92c7-3d64-4773-30865d2444a5"
+        }
+      ]
+    },
+    {
+      "appVersion": "5.6.1",
+      "compatibilities": [
+        {
+          "dataVersion": "5.6.0.62",
+          "assetVersion": "5.6.0.60",
+          "assetHash": "94e93f01-963c-d971-be63-8834d407e7f2"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.0.0",
+      "compatibilities": [
+        {
+          "dataVersion": "6.0.0.13",
+          "assetVersion": "6.0.0.10",
+          "assetHash": "2f872890-78d6-9aa4-d304-0028011b00c0"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.0.1",
+      "compatibilities": [
+        {
+          "dataVersion": "6.0.0.17",
+          "assetVersion": "6.0.0.10",
+          "assetHash": "2f872890-78d6-9aa4-d304-0028011b00c0"
+        },
+        {
+          "dataVersion": "6.0.0.21",
+          "assetVersion": "6.0.0.20",
+          "assetHash": "1ee11ab9-a04e-6032-8a9d-92e0c5449fb8"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.0.2",
+      "compatibilities": [
+        {
+          "dataVersion": "6.0.0.31",
+          "assetVersion": "6.0.0.30",
+          "assetHash": "a28db35b-8faa-87af-779d-321f002f1be4"
+        },
+        {
+          "dataVersion": "6.0.0.40",
+          "assetVersion": "6.0.0.40",
+          "assetHash": "7c61fb2e-0828-f838-cb70-e8fabb59af21"
+        },
+        {
+          "dataVersion": "6.0.0.61",
+          "assetVersion": "6.0.0.60",
+          "assetHash": "541c6eb2-38a0-ec9a-7ca3-a6fca036709a"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.1.0",
+      "compatibilities": [
+        {
+          "dataVersion": "6.1.0.11",
+          "assetVersion": "6.1.0.10",
+          "assetHash": "02efc8fe-1e5b-afb9-4e53-0889f309849d"
+        },
+        {
+          "dataVersion": "6.1.0.20",
+          "assetVersion": "6.1.0.20",
+          "assetHash": "f0e5e8e4-a79b-5ce6-5e6a-fb8f7f765461"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.1.1",
+      "compatibilities": [
+        {
+          "dataVersion": "6.1.0.25",
+          "assetVersion": "6.1.0.20",
+          "assetHash": "f0e5e8e4-a79b-5ce6-5e6a-fb8f7f765461"
+        },
+        {
+          "dataVersion": "6.1.0.33",
+          "assetVersion": "6.1.0.30",
+          "assetHash": "ecba724a-2335-7d91-9f70-b85798f79de5"
+        },
+        {
+          "dataVersion": "6.1.0.40",
+          "assetVersion": "6.1.0.40",
+          "assetHash": "ca37cbe9-6f1f-9e1b-7527-d4f06d4fbb9a"
+        },
+        {
+          "dataVersion": "6.1.0.51",
+          "assetVersion": "6.1.0.50",
+          "assetHash": "87569b72-4f80-9498-5bb1-0264b38103a2"
+        },
+        {
+          "dataVersion": "6.1.0.61",
+          "assetVersion": "6.1.0.60",
+          "assetHash": "ac7ef6d5-fa3e-9d7d-523c-5685bf6ebdfc"
+        },
+        {
+          "dataVersion": "6.1.0.62",
+          "assetVersion": "6.1.0.60",
+          "assetHash": "ac7ef6d5-fa3e-9d7d-523c-5685bf6ebdfc"
+        },
+        {
+          "dataVersion": "6.1.0.71",
+          "assetVersion": "6.1.0.70",
+          "assetHash": "07b44e7d-574e-3fdd-bd5b-f68bc10db405"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.1.2",
+      "compatibilities": [
+        {
+          "dataVersion": "6.1.0.71",
+          "assetVersion": "6.1.0.70",
+          "assetHash": "07b44e7d-574e-3fdd-bd5b-f68bc10db405"
+        },
+        {
+          "dataVersion": "6.1.0.75",
+          "assetVersion": "6.1.0.70",
+          "assetHash": "07b44e7d-574e-3fdd-bd5b-f68bc10db405"
+        },
+        {
+          "dataVersion": "6.1.0.76",
+          "assetVersion": "6.1.0.76",
+          "assetHash": "d8cb2068-d62b-c78b-fc2a-2cf2f3a55971"
+        },
+        {
+          "dataVersion": "6.1.0.80",
+          "assetVersion": "6.1.0.80",
+          "assetHash": "0404dc73-771b-23e2-e603-05b16b498eec"
+        },
+        {
+          "dataVersion": "6.1.0.90",
+          "assetVersion": "6.1.0.90",
+          "assetHash": "5c8fea5f-0b34-5023-2c3d-9e5c56168c8e"
+        },
+        {
+          "dataVersion": "6.1.0.101",
+          "assetVersion": "6.1.0.100",
+          "assetHash": "0b22244f-31da-b325-896c-3d6315542b09"
+        },
+        {
+          "dataVersion": "6.1.0.110",
+          "assetVersion": "6.1.0.110",
+          "assetHash": "062d9072-cd45-2ea5-ae3a-640fe4253a2b"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.2.0",
+      "compatibilities": [
+        {
+          "dataVersion": "6.2.0.11",
+          "assetVersion": "6.2.0.10",
+          "assetHash": "19b9528f-0869-a660-3e3c-5cea650d1bfd"
+        },
+        {
+          "dataVersion": "6.2.0.20",
+          "assetVersion": "6.2.0.20",
+          "assetHash": "41ef55a8-dc0b-11e2-741a-8f6d4edf5614"
+        },
+        {
+          "dataVersion": "6.2.0.31",
+          "assetVersion": "6.2.0.30",
+          "assetHash": "ed57dce8-2d2e-1f48-ad54-13756fcc7585"
+        },
+        {
+          "dataVersion": "6.2.0.32",
+          "assetVersion": "6.2.0.30",
+          "assetHash": "ed57dce8-2d2e-1f48-ad54-13756fcc7585"
+        },
+        {
+          "dataVersion": "6.2.0.40",
+          "assetVersion": "6.2.0.40",
+          "assetHash": "46412fdc-5144-f35b-a37f-0a93b7eb1365"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.2.1",
+      "compatibilities": [
+        {
+          "dataVersion": "6.2.0.40",
+          "assetVersion": "6.2.0.40",
+          "assetHash": "46412fdc-5144-f35b-a37f-0a93b7eb1365"
+        },
+        {
+          "dataVersion": "6.2.0.45",
+          "assetVersion": "6.2.0.40",
+          "assetHash": "46412fdc-5144-f35b-a37f-0a93b7eb1365"
+        },
+        {
+          "dataVersion": "6.2.0.50",
+          "assetVersion": "6.2.0.50",
+          "assetHash": "0cb1fbbf-4f76-5e93-1d0e-369e36882b53"
+        },
+        {
+          "dataVersion": "6.2.0.60",
+          "assetVersion": "6.2.0.60",
+          "assetHash": "6955f059-2915-c72e-6c47-7a4b1b9411ff"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.3.0",
+      "compatibilities": [
+        {
+          "dataVersion": "6.3.0.10",
+          "assetVersion": "6.3.0.10",
+          "assetHash": "fcd3e6bf-a3aa-c7ff-4de2-7f9de7909bd4"
+        },
+        {
+          "dataVersion": "6.3.0.22",
+          "assetVersion": "6.3.0.20",
+          "assetHash": "521e4dec-4b06-77d9-83f3-5752f16102d9"
+        },
+        {
+          "dataVersion": "6.3.0.31",
+          "assetVersion": "6.3.0.30",
+          "assetHash": "a2fc9a74-d750-e485-e2ee-ad584100c165"
+        },
+        {
+          "dataVersion": "6.3.0.35",
+          "assetVersion": "6.3.0.35",
+          "assetHash": "eff768df-53bc-3f37-f2ce-36ae6e3394fd"
+        },
+        {
+          "dataVersion": "6.3.0.41",
+          "assetVersion": "6.3.0.40",
+          "assetHash": "7714cbb3-e4a4-760a-52e0-9f8d2e5113a3"
+        },
+        {
+          "dataVersion": "6.3.0.50",
+          "assetVersion": "6.3.0.50",
+          "assetHash": "9ccec5b0-9866-af75-7a3a-d0c339ac8b4e"
+        },
+        {
+          "dataVersion": "6.3.0.60",
+          "assetVersion": "6.3.0.60",
+          "assetHash": "87d1512f-2170-116a-7319-599107d1c719"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.3.5",
+      "compatibilities": [
+        {
+          "dataVersion": "6.3.5.11",
+          "assetVersion": "6.3.5.10",
+          "assetHash": "b27d7728-2f30-69c2-0d7c-dca8aabc1315"
+        },
+        {
+          "dataVersion": "6.3.5.20",
+          "assetVersion": "6.3.5.20",
+          "assetHash": "5deae672-fab0-16a8-cce4-c7a8fd1164a5"
+        },
+        {
+          "dataVersion": "6.3.5.33",
+          "assetVersion": "6.3.5.30",
+          "assetHash": "9dbd5a7e-0919-db7b-a622-6ad281661b00"
+        },
+        {
+          "dataVersion": "6.3.5.35",
+          "assetVersion": "6.3.5.35",
+          "assetHash": "364a66f8-fb88-7de1-a2af-8ea0f4d61059"
+        },
+        {
+          "dataVersion": "6.3.5.40",
+          "assetVersion": "6.3.5.40",
+          "assetHash": "0f081918-3fd8-2d24-805a-292c08d85cb9"
+        },
+        {
+          "dataVersion": "6.3.5.50",
+          "assetVersion": "6.3.5.50",
+          "assetHash": "7bb38b4c-f954-adb8-9f04-7f653967ad6b"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.4.0",
+      "compatibilities": [
+        {
+          "dataVersion": "6.4.0.11",
+          "assetVersion": "6.4.0.10",
+          "assetHash": "8f97a588-5f3a-5e8c-248d-bc49ae996309"
+        },
+        {
+          "dataVersion": "6.4.0.22",
+          "assetVersion": "6.4.0.20",
+          "assetHash": "e0ce8719-8790-4f01-b65f-e3bd21d34ce2"
+        },
+        {
+          "dataVersion": "6.4.0.25",
+          "assetVersion": "6.4.0.20",
+          "assetHash": "e0ce8719-8790-4f01-b65f-e3bd21d34ce2"
+        },
+        {
+          "dataVersion": "6.4.0.33",
+          "assetVersion": "6.4.0.30",
+          "assetHash": "cce60d07-d60e-48dd-be22-12eac2e67950"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.4.1",
+      "compatibilities": [
+        {
+          "dataVersion": "6.4.0.35",
+          "assetVersion": "6.4.0.30",
+          "assetHash": "cce60d07-d60e-48dd-be22-12eac2e67950"
+        },
+        {
+          "dataVersion": "6.4.0.41",
+          "assetVersion": "6.4.0.40",
+          "assetHash": "d54c42b7-f4da-4cfd-ba36-cf747482d4fd"
+        },
+        {
+          "dataVersion": "6.4.0.50",
+          "assetVersion": "6.4.0.50",
+          "assetHash": "d113cf59-1c82-4692-87b4-7091eec6222b"
+        },
+        {
+          "dataVersion": "6.4.0.60",
+          "assetVersion": "6.4.0.60",
+          "assetHash": "015de63f-ae4c-461a-b00f-07467f2206f9"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.5.0",
+      "compatibilities": [
+        {
+          "dataVersion": "6.5.0.13",
+          "assetVersion": "6.5.0.10",
+          "assetHash": "c4febaa6-73b7-4801-a3fe-e95ed9aaf09e"
+        },
+        {
+          "dataVersion": "6.5.0.15",
+          "assetVersion": "6.5.0.10",
+          "assetHash": "c4febaa6-73b7-4801-a3fe-e95ed9aaf09e"
+        },
+        {
+          "dataVersion": "6.5.0.16",
+          "assetVersion": "6.5.0.10",
+          "assetHash": "c4febaa6-73b7-4801-a3fe-e95ed9aaf09e"
+        },
+        {
+          "dataVersion": "6.5.0.21",
+          "assetVersion": "6.5.0.20",
+          "assetHash": "99a66c29-2a08-447a-8da4-022a880ee657"
+        },
+        {
+          "dataVersion": "6.5.0.32",
+          "assetVersion": "6.5.0.30",
+          "assetHash": "b06665c0-f80c-4aa9-a050-418bf14f8f18"
+        },
+        {
+          "dataVersion": "6.5.0.35",
+          "assetVersion": "6.5.0.35",
+          "assetHash": "9173b406-18cf-4094-8922-3c57265eb1bb"
+        },
+        {
+          "dataVersion": "6.5.0.40",
+          "assetVersion": "6.5.0.40",
+          "assetHash": "9ecab3e9-cce4-48a2-87e4-1406fe46ea49"
+        },
+        {
+          "dataVersion": "6.5.0.51",
+          "assetVersion": "6.5.0.50",
+          "assetHash": "1b41362a-e58f-461b-88d5-855f71ae69a2"
+        },
+        {
+          "dataVersion": "6.5.0.60",
+          "assetVersion": "6.5.0.60",
+          "assetHash": "541ee28c-f2a4-4599-9245-e026a8b8456b"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.5.5",
+      "compatibilities": [
+        {
+          "dataVersion": "6.5.5.11",
+          "assetVersion": "6.5.5.10",
+          "assetHash": "af422876-cc95-4d92-869b-c0166ca167da"
+        },
+        {
+          "dataVersion": "6.5.5.20",
+          "assetVersion": "6.5.5.20",
+          "assetHash": "df53dc06-d8a4-4e22-bc34-abce812df84c"
+        },
+        {
+          "dataVersion": "6.5.5.32",
+          "assetVersion": "6.5.5.30",
+          "assetHash": "cba71fb5-562e-4ead-aff3-5568d75919f2"
+        },
+        {
+          "dataVersion": "6.5.5.40",
+          "assetVersion": "6.5.5.40",
+          "assetHash": "f234c2f0-2403-4e5a-958d-c26f9424aa04"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.6.0",
+      "compatibilities": [
+        {
+          "dataVersion": "6.6.0.20",
+          "assetVersion": "6.6.0.20",
+          "assetHash": "e1f2ec17-0d31-4170-a365-82d9d3d44a49"
+        },
+        {
+          "dataVersion": "6.6.0.31",
+          "assetVersion": "6.6.0.30",
+          "assetHash": "6e51c276-88ab-4e61-821a-3f677809c48e"
+        },
+        {
+          "dataVersion": "6.6.0.41",
+          "assetVersion": "6.6.0.40",
+          "assetHash": "62482784-6d23-409b-8fb8-48a14b2d1d35"
+        },
+        {
+          "dataVersion": "6.6.0.50",
+          "assetVersion": "6.6.0.50",
+          "assetHash": "7614626d-344f-4966-862d-568c61483328"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.7.0",
+      "compatibilities": [
+        {
+          "dataVersion": "6.7.0.13",
+          "assetVersion": "6.7.0.10",
+          "assetHash": "e2b8f325-79d7-4835-8e9d-ae845b1eafc3"
+        },
+        {
+          "dataVersion": "6.7.0.20",
+          "assetVersion": "6.7.0.20",
+          "assetHash": "a39bd5e1-0665-4018-beea-67509838eb0c"
+        },
+        {
+          "dataVersion": "6.7.0.30",
+          "assetVersion": "6.7.0.30",
+          "assetHash": "2f741262-9326-458a-a352-2d57f4106353"
+        },
+        {
+          "dataVersion": "6.7.0.40",
+          "assetVersion": "6.7.0.40",
+          "assetHash": "ec2163c9-138e-4806-a6e6-9da21b862698"
+        },
+        {
+          "dataVersion": "6.7.0.51",
+          "assetVersion": "6.7.0.50",
+          "assetHash": "3107e339-cb25-460d-bd0c-6d25fdee6c41"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.8.0",
+      "compatibilities": [
+        {
+          "dataVersion": "6.8.0.12",
+          "assetVersion": "6.8.0.10",
+          "assetHash": "844a9c78-6fa1-4c9d-a1df-6b3b7dc45ea4"
+        }
+      ]
+    },
+    {
+      "appVersion": "6.8.1",
+      "compatibilities": [
+        {
+          "dataVersion": "6.8.0.15",
+          "assetVersion": "6.8.0.10",
+          "assetHash": "844a9c78-6fa1-4c9d-a1df-6b3b7dc45ea4"
+        },
+        {
+          "dataVersion": "6.8.0.22",
+          "assetVersion": "6.8.0.20",
+          "assetHash": "ca811454-28e7-4a4b-870f-60516b0f2696"
+        },
+        {
+          "dataVersion": "6.8.0.30",
+          "assetVersion": "6.8.0.30",
+          "assetHash": "fa1fe9f8-d3ec-4b9b-b758-cf65da3a5b3f"
+        },
+        {
+          "dataVersion": "6.8.0.42",
+          "assetVersion": "6.8.0.40",
+          "assetHash": "c79f07b8-57af-47b6-800b-c1bb58c6a8de"
+        },
+        {
+          "dataVersion": "6.8.0.51",
+          "assetVersion": "6.8.0.50",
+          "assetHash": "967b24ff-0c4c-46f2-a1c6-df03d94bf20d"
+        },
+        {
+          "dataVersion": "6.8.0.61",
+          "assetVersion": "6.8.0.60",
+          "assetHash": "19989fd8-8328-4875-914b-87ec1b33c45c"
+        }
+      ]
+    },
+    {
+      "appVersion": "7.0.0",
+      "compatibilities": [
+        {
+          "dataVersion": "7.0.0.13",
+          "assetVersion": "7.0.0.10",
+          "assetHash": "297be9f1-aa8d-46e5-9847-1dc225271980"
+        },
+        {
+          "dataVersion": "7.0.0.15",
+          "assetVersion": "7.0.0.15",
+          "assetHash": "07ab8192-0d3b-4247-bf52-9d3f995c1d82"
+        },
+        {
+          "dataVersion": "7.0.0.20",
+          "assetVersion": "7.0.0.20",
+          "assetHash": "d9f6a8fd-f314-40ac-a886-41bfc023ce85"
+        },
+        {
+          "dataVersion": "7.0.0.32",
+          "assetVersion": "7.0.0.30",
+          "assetHash": "d82d3cd1-054a-4bd2-8403-2a0e827e2289"
+        }
+      ]
+    },
+    {
+      "appVersion": "7.1.0",
+      "compatibilities": [
+        {
+          "dataVersion": "7.1.0.12",
+          "assetVersion": "7.1.0.10",
+          "assetHash": "d44d0338-8d55-42e4-895f-65774fb158d0"
+        },
+        {
+          "dataVersion": "7.1.0.15",
+          "assetVersion": "7.1.0.10",
+          "assetHash": "d44d0338-8d55-42e4-895f-65774fb158d0"
+        },
+        {
+          "dataVersion": "7.1.0.21",
+          "assetVersion": "7.1.0.20",
+          "assetHash": "8c76037c-f22d-47ee-a325-8122a6bfffef"
+        },
+        {
+          "dataVersion": "7.1.0.31",
+          "assetVersion": "7.1.0.30",
+          "assetHash": "52d91760-58cc-4670-9fdb-01674f895ed2"
+        },
+        {
+          "dataVersion": "7.1.0.35",
+          "assetVersion": "7.1.0.35",
+          "assetHash": "4fde0da5-9f9e-49e4-8c83-551fafe31e3c"
+        },
+        {
+          "dataVersion": "7.1.0.37",
+          "assetVersion": "7.1.0.35",
+          "assetHash": "4fde0da5-9f9e-49e4-8c83-551fafe31e3c"
+        },
+        {
+          "dataVersion": "7.1.0.42",
+          "assetVersion": "7.1.0.40",
+          "assetHash": "508fe7e0-4bbd-4d5d-b93b-de97b0a83e29"
+        },
+        {
+          "dataVersion": "7.1.0.45",
+          "assetVersion": "7.1.0.45",
+          "assetHash": "edb8d1e2-2939-4015-9e92-1b795e4cd399"
+        },
+        {
+          "dataVersion": "7.1.0.46",
+          "assetVersion": "7.1.0.45",
+          "assetHash": "edb8d1e2-2939-4015-9e92-1b795e4cd399"
+        },
+        {
+          "dataVersion": "7.1.0.47",
+          "assetVersion": "7.1.0.47",
+          "assetHash": "1f66f6d6-5162-433e-93fd-dde97c3c6068"
+        },
+        {
+          "dataVersion": "7.1.0.52",
+          "assetVersion": "7.1.0.50",
+          "assetHash": "c22e23ce-8f59-4018-892c-29675d6721ec"
+        },
+        {
+          "dataVersion": "7.1.0.60",
+          "assetVersion": "7.1.0.60",
+          "assetHash": "5c92f9fa-9743-4016-9400-027876442043"
+        },
+        {
+          "dataVersion": "7.1.0.70",
+          "assetVersion": "7.1.0.70",
+          "assetHash": "1f43d17e-0318-465d-a4ed-9ea041e0b10a"
+        },
+        {
+          "dataVersion": "7.1.0.71",
+          "assetVersion": "7.1.0.70",
+          "assetHash": "1f43d17e-0318-465d-a4ed-9ea041e0b10a"
+        },
+        {
+          "dataVersion": "7.1.0.82",
+          "assetVersion": "7.1.0.80",
+          "assetHash": "aaa27b13-7c03-4bd9-a018-c4f9b6d863cf"
+        },
+        {
+          "dataVersion": "7.1.0.92",
+          "assetVersion": "7.1.0.90",
+          "assetHash": "e32b92ba-d14c-4c1b-8057-75b4aeb2b5eb"
+        },
+        {
+          "dataVersion": "7.1.0.95",
+          "assetVersion": "7.1.0.95",
+          "assetHash": "605c8d1b-26d3-4537-9500-2128e3d966bb"
+        },
+        {
+          "dataVersion": "7.1.0.100",
+          "assetVersion": "7.1.0.100",
+          "assetHash": "031ee347-8f39-4d65-91c1-00a91ad08f1d"
+        }
+      ]
+    },
+    {
       "appVersion": "7.1.1",
       "compatibilities": [
+        {
+          "dataVersion": "7.1.0.102",
+          "assetVersion": "7.1.0.100",
+          "assetHash": "031ee347-8f39-4d65-91c1-00a91ad08f1d"
+        },
+        {
+          "dataVersion": "7.1.0.103",
+          "assetVersion": "7.1.0.100",
+          "assetHash": "031ee347-8f39-4d65-91c1-00a91ad08f1d"
+        },
         {
           "dataVersion": "7.1.0.110",
           "assetVersion": "7.1.0.110",

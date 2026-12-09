@@ -3,6 +3,888 @@
   "region": "jp",
   "releases": [
     {
+      "appVersion": "1.0",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.0.1",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.1.0",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.2.0",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.3.0",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.3.1",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.3.2",
+      "appHash": "3cefa234-537b-4aab-967b-5f0f6a133d88",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.4.0",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.4.1",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.5.0",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.5.1",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.6.0",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.7.0",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.7.1",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.8.0",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.8.1",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.9.0",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.9.1",
+      "appHash": null,
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.10.0",
+      "appHash": "8e2c561f-08ae-4db9-afe4-773811510ebb",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.10.1",
+      "appHash": "f1f6f05d-7afc-e406-6782-408c2ddd3503",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.10.3",
+      "appHash": "4fc45bc9-db49-345a-a3b6-d2348e63d68c",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.11.0",
+      "appHash": "b28f7580-bea5-9e87-e7f1-719bbdf0c595",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.11.1",
+      "appHash": "a62c134f-75a9-403a-85a8-3f5133e91139",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.12.0",
+      "appHash": "e03def6b-7899-27aa-844d-2b3eff9c8b6f",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "1.13.0",
+      "appHash": "c6c0f908-bc94-4290-913e-055394757c66",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.0.0",
+      "appHash": "efb317ff-ac25-45c3-9564-13c82ff446a2",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.0.1",
+      "appHash": "662305b2-be52-1a14-01b1-260ce2f0e84c",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.0.5",
+      "appHash": "dc4a1d09-5478-4ae9-8f3b-5c3d1c3091b2",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.1.0",
+      "appHash": "0e629231-992b-e0cf-a9a4-a5550e0205a0",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.2.0",
+      "appHash": "e1cc3f99-045a-2016-3524-c205c7d59fe3",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.2.1",
+      "appHash": "342bd645-cf6c-879d-d2db-d5f407905661",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.2.2",
+      "appHash": "8f8d6d06-cd8e-aea3-4acb-e712ae9e9b89",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.3.0",
+      "appHash": "1fb7d243-1928-b377-91f7-f92c5109036f",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.3.1",
+      "appHash": "ca1012ef-1ee5-50d3-337a-a5a1d3a8e26b",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.3.2",
+      "appHash": "43bb2602-53f0-54ca-a954-e5263e383d10",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.3.5",
+      "appHash": "cc22bebb-bce8-1744-2543-16a166dd220d",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.4.0",
+      "appHash": "bbc97c21-fd22-85e6-d2e9-3bf15f0c106d",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.5.0",
+      "appHash": "cc1a7be4-5677-d61a-8aaa-713af860bd7f",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.5.1",
+      "appHash": "9c73a453-91c2-b10d-6e9e-51e6d7e95cc3",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.5.2",
+      "appHash": "6e6f82b3-452b-e73c-5eab-db6630d36bc5",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.6.0",
+      "appHash": "bbc97c21-fd22-85e6-d2e9-3bf15f0c106d",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.6.1",
+      "appHash": "afd27077-3d6f-1909-cb09-6b9906fc4df9",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.6.2",
+      "appHash": "7829ac47-d5a9-a782-033b-1987e4383573",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.7.0",
+      "appHash": "88574997-d7e9-0756-ff02-52ccc8e52c33",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.7.1",
+      "appHash": "94b4ded9-ed0a-ed06-99df-7ec84e96821b",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.7.5",
+      "appHash": "93774b40-b05f-b697-1482-c69c22a476d7",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "2.8.0",
+      "appHash": "4d9acca8-553f-c3f4-398b-a678e32e7f85",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.0.0",
+      "appHash": "f1b47666-cb22-aa43-df20-1f08852974be",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.0.1",
+      "appHash": "368ef0d9-d8bf-2096-8e1d-3d573e622e24",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.0.5",
+      "appHash": "81037123-3b65-83b9-0aa2-04e2aca20ebf",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.1.0",
+      "appHash": "3ff3e488-6897-5161-d6a8-78a495b6c490",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.1.1",
+      "appHash": "8891ebdb-9d05-051c-7eaf-de02097988cb",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.1.5",
+      "appHash": "dc5ebdc0-5cbd-5bde-b2c3-ae676e4443ed",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.2.0",
+      "appHash": "f49460b1-c536-79ec-d70e-b99b2b8421f4",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.3.0",
+      "appHash": "274addee-9651-2845-a08c-38601b06e8e4",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.4.0",
+      "appHash": "a4afe2ff-8be2-4e6b-ebbc-75d32802351e",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.4.1",
+      "appHash": "a3015fe8-785f-27e1-fb8b-546a23c82c1f",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.5.0",
+      "appHash": "5e9fea31-2613-bd13-1723-9fe15156bd66",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.6.0",
+      "appHash": "7558547e-4753-6ebd-03ff-168494c32769",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.6.5",
+      "appHash": "c5e69328-dcfd-fa80-8ec2-b478ed0719d0",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.7.0",
+      "appHash": "7558547e-4753-6ebd-03ff-168494c32769",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.8.0",
+      "appHash": "6a32c1dd-bc3e-69f0-c66e-8dd33e3b1ba2",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "3.8.1",
+      "appHash": "3f8a6157-fe09-d1f9-1ff4-4e4f251c6b5c",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "4.0.0",
+      "appHash": "46a895b6-1adf-d443-faeb-4b12cd35305f",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "4.0.5",
+      "appHash": "2179da72-9de5-23a6-f388-9e5835098ce1",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "4.1.0",
+      "appHash": "cbda2f12-c804-4163-5e11-3148631f9ab0",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "4.1.1",
+      "appHash": "41fd71f2-f715-bc10-5852-0a9d8542f760",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "5.0.0",
+      "appHash": "746b8607-0e65-489d-b060-a8986ba11b47",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "5.0.2",
+      "appHash": "a87fc6e2-689c-b5a4-1608-968c93685dd8",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "5.1.0",
+      "appHash": "cf3ff961-ca94-a787-1038-9a0fc8809b37",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "5.1.1",
+      "appHash": "539e48e0-8f54-8e09-a0b2-1c3ecdb5b178",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "5.2.0",
+      "appHash": "4ca841be-5890-6c8e-930d-eb172f8993c3",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "5.3.0",
+      "appHash": "2a9bb18f-c309-1993-5b6e-9f25ddc88be3",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "5.4.0",
+      "appHash": "9c046d6d-3f06-6370-d932-7a43220d83ad",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "5.5.0",
+      "appHash": "7d3ddef6-22d5-eecb-3a7b-77181b2d8eae",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "5.5.1",
+      "appHash": "30829b50-b4b7-d39e-1d55-21ba51e0a8bc",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "5.6.0",
+      "appHash": "452608aa-1282-11f2-99b7-0c426bcd1058",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "5.6.1",
+      "appHash": "4db9ee83-7a14-d864-4e07-43cd2887d6af",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.0.0",
+      "appHash": "5824cd37-0aab-d50a-0f3b-8a063814151f",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.0.1",
+      "appHash": "0bd8114a-e782-681a-a54e-c5ec1ffb33b5",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.0.2",
+      "appHash": "07f81444-d8b8-574e-77da-34f55d41a302",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.1.0",
+      "appHash": "4132618e-011a-2789-b7a9-03e54f90a73a",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.1.1",
+      "appHash": "0906494b-da53-8ff8-3cd5-1f5c180c0e41",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.1.2",
+      "appHash": "cdc6e74a-53a4-bf6c-f9a4-f297130eb668",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.2.0",
+      "appHash": "380c300a-4fb9-35fc-5c65-ee51bcb474c2",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.2.1",
+      "appHash": "41ef55a8-dc0b-11e2-741a-8f6d4edf5614",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.3.0",
+      "appHash": "d7cb8f7e-875d-4344-b4f4-8039a71dfe94",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.3.5",
+      "appHash": "e05c2d77-89ba-e8d5-499e-ae38549c3996",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.4.0",
+      "appHash": "6bad6856-ef61-eb43-47f5-dbc95fc5967c",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.4.1",
+      "appHash": "d67a688b-ff78-4300-bfc5-2120c000d75d",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.5.0",
+      "appHash": "3ac99d5a-1857-36ae-0993-99e2f19cbeb6",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.5.5",
+      "appHash": "6d46a7d2-043c-4fa9-a1d1-7c0b5946beb9",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.6.0",
+      "appHash": "3b21f2ea-2e70-48b3-ad1f-3c6c6b1a5a26",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.7.0",
+      "appHash": "ec88434f-2335-4a3d-9a12-593c8d15fdea",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.8.0",
+      "appHash": "4ae9d389-d613-4cef-9fab-1abc01a14574",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.8.1",
+      "appHash": "20dcf972-c5be-4cb6-87af-2185db08a10a",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "7.0.0",
+      "appHash": "23fd5dec-45ce-40c9-88db-1daaa9c1473d",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "7.1.0",
+      "appHash": "833770f2-7169-40b3-bb69-c0d27f312156",
+      "android": {
+        "versionCode": null,
+        "files": [],
+        "mirrors": []
+      }
+    },
+    {
       "appVersion": "7.1.1",
       "appHash": "6db704c5-ef80-4920-b7a4-bbddb7478093",
       "android": {
