@@ -1,0 +1,16 @@
+{
+  "schema": 3,
+  "region": "en",
+  "versions": [
+    {
+      "appVersion": "6.1.6",
+      "compatibilities": [
+        {
+          "dataVersion": "6.1.50.50",
+          "assetVersion": "6.1.50.50",
+          "assetHash": "159ec051-1711-4383-af23-cf63090ba38a"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "schema": 3,
+  "repositories": [
+    {
+      "name": "github",
+      "url": "https://github.com/ReversedSEKAI/sssekai-info.git",
+      "webUrl": "https://github.com/ReversedSEKAI/sssekai-info"
+    }
+  ]
+}
