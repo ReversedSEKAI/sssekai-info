@@ -3,6 +3,56 @@
   "region": "jp",
   "releases": [
     {
+      "appVersion": "7.0.0",
+      "appHash": "23fd5dec-45ce-40c9-88db-1daaa9c1473d",
+      "android": {
+        "versionCode": 300129,
+        "files": [
+          {
+            "name": "com.sega.pjsekai.UnityDataAssetPack.apk",
+            "size": 317790945,
+            "sha256": "cdf118ab91d82a66bf9f777aef978d66cce4e07fb1ec8a49f3c72501c5420673"
+          },
+          {
+            "name": "com.sega.pjsekai.config.arm64_v8a.apk",
+            "size": 67365387,
+            "sha256": "7069695cc9caa2edec419691251d7a7d318ec4a058c774d53346d034da3f4285"
+          },
+          {
+            "name": "com.sega.pjsekai.apk",
+            "size": 91239283,
+            "sha256": "37d1bb23431afebd7440f87b3deaf61037b7d748525e0ae3f435146f6b8a5152"
+          }
+        ],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "7.1.0",
+      "appHash": "833770f2-7169-40b3-bb69-c0d27f312156",
+      "android": {
+        "versionCode": 300131,
+        "files": [
+          {
+            "name": "com.sega.pjsekai.UnityDataAssetPack.apk",
+            "size": 317865049,
+            "sha256": "5ff9cb1aca75885a755f39a3bf5d830b8cfc5eca8ab5dec6c7b577f298541e17"
+          },
+          {
+            "name": "com.sega.pjsekai.config.arm64_v8a.apk",
+            "size": 67369483,
+            "sha256": "62479cb76ac7e6322b013a80e8bd66d0947420d87bf7c9eff894101cb1a47678"
+          },
+          {
+            "name": "com.sega.pjsekai.apk",
+            "size": 91411315,
+            "sha256": "e7c7b9d88f63ddd389cb5826f481ee457855d4a3c12f3afc290983a970e51bf3"
+          }
+        ],
+        "mirrors": []
+      }
+    },
+    {
       "appVersion": "7.1.1",
       "appHash": "6db704c5-ef80-4920-b7a4-bbddb7478093",
       "android": {

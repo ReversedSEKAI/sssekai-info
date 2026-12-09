@@ -3,6 +3,66 @@
   "region": "en",
   "releases": [
     {
+      "appVersion": "6.0.0",
+      "appHash": "f1ee1828-9953-48d6-8eaa-b5e24e6a5bf4",
+      "android": {
+        "versionCode": 108,
+        "files": [
+          {
+            "name": "com.sega.ColorfulStage.en.config.arm64_v8a.apk",
+            "size": 68869131,
+            "sha256": "eabd0aa36007da24e4cd2146edb58dd02fb8c24e8dc31bee31a77fb4a3f66a2e"
+          },
+          {
+            "name": "com.sega.ColorfulStage.en.apk",
+            "size": 155478235,
+            "sha256": "5c9465d56096cbf52229a005bf922dabfdf22d9ad82a424e7eb47fca112a6f02"
+          }
+        ],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.1.0",
+      "appHash": "35d80a91-9586-46e6-9713-cc8bf9f36916",
+      "android": {
+        "versionCode": 109,
+        "files": [
+          {
+            "name": "com.sega.ColorfulStage.en.config.arm64_v8a.apk",
+            "size": 70515795,
+            "sha256": "fac596877a04b439c86d63f2fd3db5b67423a3694a2d70c2a1757d46b11f1b56"
+          },
+          {
+            "name": "com.sega.ColorfulStage.en.apk",
+            "size": 163933601,
+            "sha256": "f4e03b9290aae5398cee1ce97595dd27b7e8f0df5b7cab63a6e95b1d318eec4d"
+          }
+        ],
+        "mirrors": []
+      }
+    },
+    {
+      "appVersion": "6.1.5",
+      "appHash": "6509628a-73ca-468f-aed7-25454d94cf34",
+      "android": {
+        "versionCode": 111,
+        "files": [
+          {
+            "name": "com.sega.ColorfulStage.en.config.arm64_v8a.apk",
+            "size": 70577235,
+            "sha256": "f540747dbcdfa118829545e00c3109d35ccd1ae96016f26d83457642072e8133"
+          },
+          {
+            "name": "com.sega.ColorfulStage.en.apk",
+            "size": 166409298,
+            "sha256": "88a49a7bc516897a26e8e3e9eed0e8cb57cd521e3985e109bbc7400a6de406fb"
+          }
+        ],
+        "mirrors": []
+      }
+    },
+    {
       "appVersion": "6.1.6",
       "appHash": "043437c7-7a98-400c-ae3d-9be091ef9bf3",
       "android": {

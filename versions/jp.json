@@ -3,8 +3,138 @@
   "region": "jp",
   "versions": [
     {
+      "appVersion": "7.0.0",
+      "compatibilities": [
+        {
+          "dataVersion": "7.0.0.13",
+          "assetVersion": "7.0.0.10",
+          "assetHash": "297be9f1-aa8d-46e5-9847-1dc225271980"
+        },
+        {
+          "dataVersion": "7.0.0.15",
+          "assetVersion": "7.0.0.15",
+          "assetHash": "07ab8192-0d3b-4247-bf52-9d3f995c1d82"
+        },
+        {
+          "dataVersion": "7.0.0.20",
+          "assetVersion": "7.0.0.20",
+          "assetHash": "d9f6a8fd-f314-40ac-a886-41bfc023ce85"
+        },
+        {
+          "dataVersion": "7.0.0.32",
+          "assetVersion": "7.0.0.30",
+          "assetHash": "d82d3cd1-054a-4bd2-8403-2a0e827e2289"
+        }
+      ]
+    },
+    {
+      "appVersion": "7.1.0",
+      "compatibilities": [
+        {
+          "dataVersion": "7.1.0.12",
+          "assetVersion": "7.1.0.10",
+          "assetHash": "d44d0338-8d55-42e4-895f-65774fb158d0"
+        },
+        {
+          "dataVersion": "7.1.0.15",
+          "assetVersion": "7.1.0.10",
+          "assetHash": "d44d0338-8d55-42e4-895f-65774fb158d0"
+        },
+        {
+          "dataVersion": "7.1.0.21",
+          "assetVersion": "7.1.0.20",
+          "assetHash": "8c76037c-f22d-47ee-a325-8122a6bfffef"
+        },
+        {
+          "dataVersion": "7.1.0.31",
+          "assetVersion": "7.1.0.30",
+          "assetHash": "52d91760-58cc-4670-9fdb-01674f895ed2"
+        },
+        {
+          "dataVersion": "7.1.0.35",
+          "assetVersion": "7.1.0.35",
+          "assetHash": "4fde0da5-9f9e-49e4-8c83-551fafe31e3c"
+        },
+        {
+          "dataVersion": "7.1.0.37",
+          "assetVersion": "7.1.0.35",
+          "assetHash": "4fde0da5-9f9e-49e4-8c83-551fafe31e3c"
+        },
+        {
+          "dataVersion": "7.1.0.42",
+          "assetVersion": "7.1.0.40",
+          "assetHash": "508fe7e0-4bbd-4d5d-b93b-de97b0a83e29"
+        },
+        {
+          "dataVersion": "7.1.0.45",
+          "assetVersion": "7.1.0.45",
+          "assetHash": "edb8d1e2-2939-4015-9e92-1b795e4cd399"
+        },
+        {
+          "dataVersion": "7.1.0.46",
+          "assetVersion": "7.1.0.45",
+          "assetHash": "edb8d1e2-2939-4015-9e92-1b795e4cd399"
+        },
+        {
+          "dataVersion": "7.1.0.47",
+          "assetVersion": "7.1.0.47",
+          "assetHash": "1f66f6d6-5162-433e-93fd-dde97c3c6068"
+        },
+        {
+          "dataVersion": "7.1.0.52",
+          "assetVersion": "7.1.0.50",
+          "assetHash": "c22e23ce-8f59-4018-892c-29675d6721ec"
+        },
+        {
+          "dataVersion": "7.1.0.60",
+          "assetVersion": "7.1.0.60",
+          "assetHash": "5c92f9fa-9743-4016-9400-027876442043"
+        },
+        {
+          "dataVersion": "7.1.0.70",
+          "assetVersion": "7.1.0.70",
+          "assetHash": "1f43d17e-0318-465d-a4ed-9ea041e0b10a"
+        },
+        {
+          "dataVersion": "7.1.0.71",
+          "assetVersion": "7.1.0.70",
+          "assetHash": "1f43d17e-0318-465d-a4ed-9ea041e0b10a"
+        },
+        {
+          "dataVersion": "7.1.0.82",
+          "assetVersion": "7.1.0.80",
+          "assetHash": "aaa27b13-7c03-4bd9-a018-c4f9b6d863cf"
+        },
+        {
+          "dataVersion": "7.1.0.92",
+          "assetVersion": "7.1.0.90",
+          "assetHash": "e32b92ba-d14c-4c1b-8057-75b4aeb2b5eb"
+        },
+        {
+          "dataVersion": "7.1.0.95",
+          "assetVersion": "7.1.0.95",
+          "assetHash": "605c8d1b-26d3-4537-9500-2128e3d966bb"
+        },
+        {
+          "dataVersion": "7.1.0.100",
+          "assetVersion": "7.1.0.100",
+          "assetHash": "031ee347-8f39-4d65-91c1-00a91ad08f1d"
+        }
+      ]
+    },
+    {
       "appVersion": "7.1.1",
       "compatibilities": [
+        {
+          "dataVersion": "7.1.0.102",
+          "assetVersion": "7.1.0.100",
+          "assetHash": "031ee347-8f39-4d65-91c1-00a91ad08f1d"
+        },
+        {
+          "dataVersion": "7.1.0.103",
+          "assetVersion": "7.1.0.100",
+          "assetHash": "031ee347-8f39-4d65-91c1-00a91ad08f1d"
+        },
         {
           "dataVersion": "7.1.0.110",
           "assetVersion": "7.1.0.110",
