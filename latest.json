@@ -1,15 +1,17 @@
 {
-  "schema": 2,
+  "schema": 3,
   "latest": {
     "en": {
       "appVersion": "6.1.6",
       "dataVersion": "6.1.50.50",
-      "assetVersion": "6.1.50.50"
+      "assetVersion": "6.1.50.50",
+      "assetHash": "159ec051-1711-4383-af23-cf63090ba38a"
     },
     "jp": {
       "appVersion": "7.1.1",
       "dataVersion": "7.1.0.103",
-      "assetVersion": "7.1.0.100"
+      "assetVersion": "7.1.0.100",
+      "assetHash": "031ee347-8f39-4d65-91c1-00a91ad08f1d"
     }
   }
 }
