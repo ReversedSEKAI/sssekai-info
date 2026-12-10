@@ -1,5 +1,5 @@
 {
-  "schema": 3,
+  "schema": 4,
   "region": "en",
   "releases": [
     {
@@ -19,6 +19,13 @@
             "sha256": "5c9465d56096cbf52229a005bf922dabfdf22d9ad82a424e7eb47fca112a6f02"
           }
         ],
+        "mirrors": []
+      },
+      "ios": {
+        "bundleId": "com.sega.ColorfulStage.en",
+        "externalVersionId": null,
+        "build": null,
+        "files": [],
         "mirrors": []
       }
     },
@@ -40,6 +47,13 @@
           }
         ],
         "mirrors": []
+      },
+      "ios": {
+        "bundleId": "com.sega.ColorfulStage.en",
+        "externalVersionId": null,
+        "build": null,
+        "files": [],
+        "mirrors": []
       }
     },
     {
@@ -60,6 +74,13 @@
           }
         ],
         "mirrors": []
+      },
+      "ios": {
+        "bundleId": "com.sega.ColorfulStage.en",
+        "externalVersionId": null,
+        "build": null,
+        "files": [],
+        "mirrors": []
       }
     },
     {
@@ -79,6 +100,13 @@
             "sha256": "04707bebfb4d2952ddae1b88cdc2c06e8ae966902c33d99aa604c91a55a36218"
           }
         ],
+        "mirrors": []
+      },
+      "ios": {
+        "bundleId": "com.sega.ColorfulStage.en",
+        "externalVersionId": null,
+        "build": null,
+        "files": [],
         "mirrors": []
       }
     }
