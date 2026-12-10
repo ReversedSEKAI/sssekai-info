@@ -1,17 +1,15 @@
 {
-  "schema": 4,
+  "schema": 3,
   "regions": {
     "en": {
       "name": "Global",
       "package": "com.sega.ColorfulStage.en",
-      "playStorefront": "US",
-      "iosBundleId": "com.sega.ColorfulStage.en"
+      "playStorefront": "US"
     },
     "jp": {
       "name": "Japan",
       "package": "com.sega.pjsekai",
-      "playStorefront": "JP",
-      "iosBundleId": "com.sega.pjsekai"
+      "playStorefront": "JP"
     }
   }
 }

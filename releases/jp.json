@@ -1,5 +1,5 @@
 {
-  "schema": 4,
+  "schema": 3,
   "region": "jp",
   "releases": [
     {
@@ -24,13 +24,6 @@
             "sha256": "37d1bb23431afebd7440f87b3deaf61037b7d748525e0ae3f435146f6b8a5152"
           }
         ],
-        "mirrors": []
-      },
-      "ios": {
-        "bundleId": "com.sega.pjsekai",
-        "externalVersionId": null,
-        "build": null,
-        "files": [],
         "mirrors": []
       }
     },
@@ -57,13 +50,6 @@
           }
         ],
         "mirrors": []
-      },
-      "ios": {
-        "bundleId": "com.sega.pjsekai",
-        "externalVersionId": null,
-        "build": null,
-        "files": [],
-        "mirrors": []
       }
     },
     {
@@ -88,13 +74,6 @@
             "sha256": "e1f7177bf3f03dc026a37fcca16692cef05819997cd260fadaf611c7ade4c248"
           }
         ],
-        "mirrors": []
-      },
-      "ios": {
-        "bundleId": "com.sega.pjsekai",
-        "externalVersionId": null,
-        "build": null,
-        "files": [],
         "mirrors": []
       }
     }
