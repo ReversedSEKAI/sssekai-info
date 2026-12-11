@@ -141,6 +141,16 @@
           "assetHash": "337ea503-35a7-40fb-905b-cd06b48359b7"
         }
       ]
+    },
+    {
+      "appVersion": "7.2.0",
+      "compatibilities": [
+        {
+          "dataVersion": "7.2.0.11",
+          "assetVersion": "7.2.0.10",
+          "assetHash": "455d618c-9e16-4abf-8674-df47031395d2"
+        }
+      ]
     }
   ]
 }

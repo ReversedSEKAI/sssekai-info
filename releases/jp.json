@@ -76,6 +76,31 @@
         ],
         "mirrors": []
       }
+    },
+    {
+      "appVersion": "7.2.0",
+      "appHash": "26c5fc54-a5bf-4a00-9f1b-f1bf93275465",
+      "android": {
+        "versionCode": 300133,
+        "files": [
+          {
+            "name": "com.sega.pjsekai.UnityDataAssetPack.apk",
+            "size": 334449175,
+            "sha256": "b4677e32e8e7a977fc6d9bf463373b5cd4818db998dfba993c49757cab499354"
+          },
+          {
+            "name": "com.sega.pjsekai.apk",
+            "size": 91841395,
+            "sha256": "8a23f9fdbd1b843f3f30faece50fe65c0b334b0c25fd6ca84767f79d86b5d2ee"
+          },
+          {
+            "name": "com.sega.pjsekai.config.arm64_v8a.apk",
+            "size": 68536921,
+            "sha256": "b2e5a0aa624733e9f1b919d21cfc9a23b9c0c0e6db30ef1e8863293937b7f9b5"
+          }
+        ],
+        "mirrors": []
+      }
     }
   ]
 }
