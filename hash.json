@@ -1,13 +1,13 @@
 {
   "files": {
-    "apps.json": "bdbfa56cde4862e7607365cbdad31a4400022b4824024b74f5e07a1b119a4c49",
-    "fallbacks.json": "b72c563375287df79a43a59a518edb69bc7e1acb915b5dce41f3ca2fe09224f2",
-    "latest.json": "decc4dc3df3dc321fa94014a3e6202685413fe500f74e84629c224ae7186e49a",
+    "apps.json": "816733ce08d7e34cfe9123ccd432402e9d7ef1f16f2c803029f353d43fdd19d2",
+    "fallbacks.json": "581fc1b13b3d961db45a4bc878e10b83ae10c265527d639f09e8acb0f9c3d705",
+    "latest.json": "21c58c5fbf63c644be95da14aa9de45c326a7a0019e6728c317834072019356d",
     "releases/en.json": "814ab54f4bf494e6287d56e076706d5e13af3240cb8903e752ec75c076253383",
     "releases/jp.json": "a594e8d9ed1677e79212d8dfc1c7740af28ceb6a3c2a5451cbcf57804b3bf2ed",
     "versions/en.json": "1919cd447b39fb94e57367cdbabc8b753f0763816801d3a359f93760ed1ea7b6",
     "versions/jp.json": "2c829b9a055ef7ae1cb54e49b486ace7af7c068652eed7d3ca66827dbff3ebf0"
   },
   "schema": 1,
-  "tree": "84a7f0fa15d097877f1bb54fdcf51680d9294225873901dfce39dd171a592403"
+  "tree": "82bdb0157ce3ddcbd6c4fa96bee11b22199cb09200a81fcdba71ed5cec9ef822"
 }
