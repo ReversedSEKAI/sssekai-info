@@ -1,5 +1,5 @@
 {
-  "schema": 3,
+  "schema": 4,
   "region": "en",
   "versions": [
     {
@@ -104,6 +104,13 @@
           "dataVersion": "6.1.51.0",
           "assetVersion": "6.1.50.50",
           "assetHash": "159ec051-1711-4383-af23-cf63090ba38a"
+        },
+        {
+          "dataVersion": "6.1.51.10",
+          "assetVersion": "6.1.50.50",
+          "assetHash": "159ec051-1711-4383-af23-cf63090ba38a",
+          "masterHash": "eebf19473f32e6fcd292d732c249c77d0b9d0f53bfe268486d8a867e51fdcc08",
+          "masterSplitCount": 7
         }
       ]
     }

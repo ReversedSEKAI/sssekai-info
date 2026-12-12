@@ -1,5 +1,5 @@
 {
-  "schema": 3,
+  "schema": 4,
   "region": "jp",
   "versions": [
     {
@@ -148,7 +148,9 @@
         {
           "dataVersion": "7.2.0.11",
           "assetVersion": "7.2.0.10",
-          "assetHash": "455d618c-9e16-4abf-8674-df47031395d2"
+          "assetHash": "455d618c-9e16-4abf-8674-df47031395d2",
+          "masterHash": "d613c0b486783960bec3f00a7e88ca0c256f41cd5ef529641234e812fc812c85",
+          "masterSplitCount": 7
         }
       ]
     }
