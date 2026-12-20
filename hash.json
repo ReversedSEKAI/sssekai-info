@@ -2,12 +2,12 @@
   "files": {
     "apps.json": "816733ce08d7e34cfe9123ccd432402e9d7ef1f16f2c803029f353d43fdd19d2",
     "fallbacks.json": "581fc1b13b3d961db45a4bc878e10b83ae10c265527d639f09e8acb0f9c3d705",
-    "latest.json": "fb71f4f926785d88cd6640782cecba01798445416faa6ac8ff29847fd070e4a7",
+    "latest.json": "fb91a9b3434fe23bb64a5dc826cd2fdc7df83240616a78d342fa1a0d6c33792f",
     "releases/en.json": "814ab54f4bf494e6287d56e076706d5e13af3240cb8903e752ec75c076253383",
     "releases/jp.json": "a594e8d9ed1677e79212d8dfc1c7740af28ceb6a3c2a5451cbcf57804b3bf2ed",
     "versions/en.json": "f0aad3b2152ba3b8f5ba676dbe8658289fbef6f7b231cf95ab94c628ec709ed9",
-    "versions/jp.json": "168f8c2e1900b7054651a3ef9bcb474bb1eb3bdd4b9a852e10c0c2020ec08128"
+    "versions/jp.json": "cb27e353085aae188e44cb82502d5a47c418e38f4d4f318a7ebdeee784ab8400"
   },
   "schema": 1,
-  "tree": "ff00160155b5e84b9215c9e6b241ceb87e2a903f1aa7db47d9f64bcb60257848"
+  "tree": "c43eb00528f5bc0c36ad967a16ac41ae461742db746954c20dba1e270b07f6c1"
 }
