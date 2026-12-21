@@ -120,6 +120,18 @@
           "masterSplitCount": 7
         }
       ]
+    },
+    {
+      "appVersion": "6.2.0",
+      "compatibilities": [
+        {
+          "dataVersion": "6.2.0.1",
+          "assetVersion": "6.2.0.1",
+          "assetHash": "931bd1dc-dbdb-481d-b653-6d46936ea5bb",
+          "masterHash": "7fcc06149f7318f604bd0e72d2efa8b02b399f81d34227249a650472663f75ba",
+          "masterSplitCount": 7
+        }
+      ]
     }
   ]
 }
