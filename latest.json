@@ -3,9 +3,9 @@
   "latest": {
     "en": {
       "appVersion": "6.2.0",
-      "dataVersion": "6.2.0.1",
-      "assetVersion": "6.2.0.1",
-      "assetHash": "931bd1dc-dbdb-481d-b653-6d46936ea5bb"
+      "dataVersion": "6.2.0.10",
+      "assetVersion": "6.2.0.10",
+      "assetHash": "b9b2687c-24aa-4a5e-9e2c-75f69b895723"
     },
     "jp": {
       "appVersion": "7.2.0",
