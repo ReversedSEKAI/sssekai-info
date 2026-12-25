@@ -165,6 +165,13 @@
           "assetHash": "e271b350-8121-4cce-be84-a77c31cf8a3d",
           "masterHash": "bdba9c6bb749d8dd4ad81489d39504b2e72bb18accd1528d23930eabe2320fae",
           "masterSplitCount": 7
+        },
+        {
+          "dataVersion": "7.2.0.40",
+          "assetVersion": "7.2.0.40",
+          "assetHash": "e2b19d3e-40f6-4471-ac09-a8d6163ac7c0",
+          "masterHash": "af1213c328bc3f62d227b30de378aacedf53a9f0abf449ad436364e581b923a4",
+          "masterSplitCount": 7
         }
       ]
     }
